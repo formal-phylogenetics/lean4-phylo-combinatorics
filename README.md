@@ -4,8 +4,10 @@
 
 Lean 4 formalizations of papers on the combinatorics of phylogenetic trees and networks: how a tree
 is determined by its metric, its clusters or its lowest common ancestors, the compatibility of
-characters and perfect phylogeny, the decomposition of networks with recombination, and the
-amalgamation of quartets, with the complexity of these problems.
+characters and perfect phylogeny, the decomposition of networks with recombination, the
+amalgamation of quartets, the shape and balance of trees, the reconstruction of trees and networks
+from their induced subtrees, the structure and enumeration of networks, and phylogenetic diversity,
+with the complexity of these problems.
 
 This repository is a hub of theory in the collection rooted at
 [lean4-phylogenetics](https://github.com/formal-phylogenetics/lean4-phylogenetics). It holds the
@@ -28,10 +30,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 6 | 0 | 0 | 2 | 4 |
-| [2. Perfect phylogeny and character compatibility](#2-perfect-phylogeny-and-character-compatibility) | 10 | 1 | 0 | 0 | 9 |
-| [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 3 | 0 | 0 | 0 | 3 |
-| **All** | **19** | **1** | **0** | **2** | **16** |
+| [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 37 | 0 | 0 | 2 | 35 |
+| [2. Perfect phylogeny and character compatibility](#2-perfect-phylogeny-and-character-compatibility) | 41 | 1 | 0 | 0 | 40 |
+| [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 34 | 0 | 0 | 0 | 34 |
+| [4. Tree shape and balance](#4-tree-shape-and-balance) | 15 | 0 | 0 | 0 | 15 |
+| [5. Induced subtrees and decks](#5-induced-subtrees-and-decks) | 10 | 0 | 0 | 0 | 10 |
+| [6. Network structure and enumeration](#6-network-structure-and-enumeration) | 77 | 0 | 0 | 0 | 77 |
+| [7. Phylogenetic diversity](#7-phylogenetic-diversity) | 5 | 0 | 0 | 0 | 5 |
+| **All** | **219** | **1** | **0** | **2** | **216** |
 
 <!-- END catalog:summary -->
 
@@ -48,11 +54,42 @@ results go to the root library.
 ### 1. Tree characterization, compatibility and reconstruction
 
 - [ ] Buneman (1971), [The Recovery of Trees from Measures of Dissimilarity](https://homepages.inf.ed.ac.uk/opb/homepagefiles/phylogeny-scans/manuscripts.pdf), partly covered by lean4-phylogenetics
+- [ ] Sattath, Tversky (1977), [Additive Similarity Trees](https://doi.org/10.1007/BF02293654)
 - [ ] Aho et al. (1981), [Inferring a Tree from Lowest Common Ancestors with an Application to the Optimization of Relational Expressions](https://doi.org/10.1137/0210030)
-- [ ] Robinson, Foulds (1981), [Comparison of Phylogenetic Trees](https://doi.org/10.1016/0025-5564(81)90043-2)
+- [ ] Bandelt, Dress (1992), [A canonical decomposition theory for metrics on a finite set](https://doi.org/10.1016/0001-8708(92)90061-O)
 - [ ] Steel (1992), [The Complexity of Reconstructing Trees from Qualitative Characters and Subtrees](https://doi.org/10.1007/BF02618470), partly covered by lean4-phylogenetics
 - [ ] Warnow (1994), [Tree Compatibility and Inferring Evolutionary History](https://doi.org/10.1006/jagm.1994.1018)
+- [ ] Leclerc (1995), [Minimum spanning trees for tree metrics: abridgements and adjustments](https://doi.org/10.1007/bf03040856)
+- [ ] Ng, Wormald (1996), [Reconstruction of rooted trees from subtrees](https://doi.org/10.1016/0166-218x(95)00074-2)
 - [ ] Henzinger, King, Warnow (1999), [Constructing a Tree from Homeomorphic Subtrees, with Applications to Computational Evolutionary Biology](https://doi.org/10.1007/PL00009268)
+- [ ] Yang (2000), [Complexity of the simplest phylogenetic estimation problem](https://doi.org/10.1098/rspb.2000.0974)
+- [ ] King, Zhang, Zhou (2003), [On the complexity of distance-based evolutionary tree reconstruction](https://www.semanticscholar.org/paper/0ad2bf9b582b43dc15f589cbff690c9805bd8cb8)
+- [ ] Pachter, Speyer (2004), [Reconstructing Trees from Subtree Weights](https://doi.org/10.1016/S0893-9659(04)90095-X)
+- [ ] Ying-Jun et al. (2005), [INFERRING PHYLOGENETIC RELATIONSHIPS AVOIDING FORBIDDEN ROOTED TRIPLETS](https://doi.org/10.1142/9781860947322_0034)
+- [ ] Bryant, Lagergren (2006), [Compatibility of unrooted phylogenetic trees is FPT](https://doi.org/10.1016/j.tcs.2005.10.033)
+- [ ] Steel (2007), [Phylogenetics: Challenges and Conjectures](https://www.math.canterbury.ac.nz/~m.steel/Non_UC/files/research/conjectures_updated.pdf)
+- [ ] Steel, Sanderson (2010), [Characterizing phylogenetically decisive taxon coverage](https://doi.org/10.1016/j.aml.2009.08.009)
+- [ ] Sanderson, McMahon, Steel (2010), [Phylogenomics with incomplete taxon coverage: the limits to inference](https://doi.org/10.1186/1471-2148-10-155)
+- [ ] Guillemot, Jansson, Sung (2011), [Computing a Smallest Multilabeled Phylogenetic Tree from Rooted Triplets](https://doi.org/10.1109/tcbb.2010.77)
+- [ ] Sanderson, McMahon, Steel (2011), [Terraces in Phylogenetic Tree Space](https://doi.org/10.1126/science.1206357)
+- [ ] Kleinman (2012), [Combinatorial Phylogenetics of Reconstruction Algorithms](https://www.semanticscholar.org/paper/5d88e2120969cd0fe10017ad8f664f24c2044ff0)
+- [ ] Tazehkand, Hashemi, Poormohammadi (2012), [New Algorithms on Rooted Triplet Consistency](https://arxiv.org/abs/1205.3532)
+- [ ] Jansson, Lemence, Lingas (2012), [The Complexity of Inferring a Minimally Resolved Phylogenetic Supertree](https://doi.org/10.1137/100811489)
+- [ ] Dress, Huber, Steel (2012), [‘Lassoing’ a phylogenetic tree I: basic properties, shellings, and covers](https://doi.org/10.1007/s00285-011-0450-4)
+- [ ] Huber, Popescu (2013), [Lassoing and corralling rooted phylogenetic trees.](https://doi.org/10.1007/s11538-013-9815-8)
+- [ ] Huber, Steel (2014), [Tree Reconstruction from Triplet Cover Distances](https://doi.org/10.37236/3388)
+- [ ] Warnow (2017), [Computational Phylogenetics: An Introduction to Designing Methods for Phylogeny Estimation](https://doi.org/10.1017/9781316882313)
+- [ ] Huber, Moulton, Steel (2017), [Minimum triplet covers of binary phylogenetic X-trees](https://doi.org/10.1007/s00285-017-1117-6)
+- [ ] Grünewald et al. (2018), [Combinatorial properties of triplet covers for binary trees](https://doi.org/10.1016/j.aam.2018.04.002)
+- [ ] Bordewich et al. (2020), [Algorithms and Complexity in Phylogenetics](https://doi.org/10.4230/DagRep.9.10.134)
+- [ ] Parvini, Braught, Fernández-Baca (2020), [Checking Phylogenetic Decisiveness in Theory and in Practice](https://arxiv.org/abs/2002.09722)
+- [ ] Delucchi, Hoessly, Paolini (2020), [Impossibility Results on Stability of Phylogenetic Consensus Methods](https://doi.org/10.1093/sysbio/syz071)
+- [ ] Farah et al. (2020), [Phylogenomic terraces: presence and implication in species tree estimation from gene trees](https://doi.org/10.1101/2020.04.19.048843)
+- [ ] Parvini, Fernández-Baca (2021), [Exact Algorithms for No-Rainbow Coloring and Phylogenetic Decisiveness](https://arxiv.org/abs/2104.02103)
+- [ ] Farah et al. (2021), [Species Tree Estimation from Gene Trees by Minimizing Deep Coalescence and Maximizing Quartet Consistency: A Comparative Study and the Presence of Pseudo Species Tree Terraces](https://doi.org/10.1093/sysbio/syab026)
+- [ ] Habib et al. (2024), [Terraces in species tree inference from gene trees](https://doi.org/10.1186/s12862-024-02309-z)
+- [ ] Fischer, Pott (2025), [Perfect Taxon Sampling and Fixing Taxon Traceability: Introducing a Class of Phylogenetically Decisive Collections of Taxon Sets](https://doi.org/10.1007/s11538-025-01457-7)
+- [ ] random-notes contributors (2026), [The last covered triple determines phylogenetic decisiveness](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/decisive-locus-threshold/paper.tex)
 
 ### 2. Perfect phylogeny and character compatibility
 
@@ -60,18 +97,199 @@ results go to the root library.
 - [ ] Gusfield (1991), [Efficient Algorithms for Inferring Evolutionary Trees](https://doi.org/10.1002/net.3230210104)
 - [ ] Kannan, Warnow (1992), [Triangulating 3-Colored Graphs](https://doi.org/10.1137/0405019)
 - [ ] Bodlaender, Fellows, Warnow (1992), [Two Strikes Against Perfect Phylogeny](https://doi.org/10.1007/3-540-55719-9_80)
+- [ ] Agarwala, Fernández-Baca (1994), [A Polynomial-Time Algorithm for the Perfect Phylogeny Problem When the Number of Character States Is Fixed](https://doi.org/10.1137/S0097539793244587)
 - [ ] Kannan, Warnow (1994), [Inferring Evolutionary History from DNA Sequences](https://doi.org/10.1137/S0097539791222171)
 - [ ] McMorris, Warnow, Wimer (1994), [Triangulating Vertex-Colored Graphs](https://doi.org/10.1137/S0895480192229273)
-- [ ] Agarwala, Fernández-Baca (1994), [A Polynomial-Time Algorithm for the Perfect Phylogeny Problem When the Number of Character States Is Fixed](https://doi.org/10.1137/S0097539793244587)
 - [ ] Kannan, Warnow (1997), [A Fast Algorithm for the Computation and Enumeration of Perfect Phylogenies](https://doi.org/10.1137/S0097539794279067)
 - [ ] Bodlaender et al. (2000), [The Hardness of Perfect Phylogeny, Feasible Register Assignment and Other Problems on Thin Colored Graphs](https://doi.org/10.1016/S0304-3975(98)00342-9)
+- [ ] Gusfield (2002), [Haplotyping as perfect phylogeny](https://doi.org/10.1145/565196.565218)
+- [ ] Eskin, Halperin, Karp (2003), [Efficient reconstruction of haplotype structure via perfect phylogeny.](https://doi.org/10.1142/s0219720003000174)
+- [ ] Bafna et al. (2003), [Haplotyping as Perfect Phylogeny: A Direct Approach](https://doi.org/10.1089/10665270360688048)
+- [ ] Chung, Gusfield (2003), [Perfect phylogeny haplotyper: haplotype inferral using a tree model](https://doi.org/10.1093/bioinformatics/btg078)
+- [ ] Bafna et al. (2004), [A Note on Efficient Computation of Haplotypes via Perfect Phylogeny](https://doi.org/10.1089/cmb.2004.11.858)
+- [ ] VijayaSatya, Mukherjee (2005), [An efficient algorithm for perfect phylogeny haplotyping](https://doi.org/10.1109/csb.2005.12)
+- [ ] Gad, Ron (2005), [THE INCOMPLETE PERFECT PHYLOGENY HAPLOTYPE PROBLEM](https://doi.org/10.1142/s0219720005001090)
+- [ ] Ding, Filkov, Gusfield (2006), [A Linear-Time Algorithm for the Perfect Phylogeny Haplotyping (PPH) Problem](https://doi.org/10.1089/cmb.2006.13.522)
+- [ ] Vijayasatya, Mukherjee (2006), [An Optimal Algorithm for Perfect Phylogeny Haplotyping](https://doi.org/10.1089/cmb.2006.13.897)
+- [ ] Blelloch et al. (2006), [Fixed Parameter Tractability of Binary Near-Perfect Phylogenetic Tree Reconstruction](https://doi.org/10.1007/11786986_58)
 - [x] Gusfield, Bansal, Bafna, Song (2007), [A Decomposition Theory for Phylogenetic Networks and Incompatible Characters](https://doi.org/10.1089/cmb.2006.0137): [lean4-gusfield2007](https://github.com/formal-phylogenetics/lean4-gusfield2007)
+- [ ] van Iersel et al. (2008), [Shorelines of islands of tractability: algorithms for parsimony and minimum perfect phylogeny haplotyping problems.](https://doi.org/10.1109/tcbb.2007.70232)
+- [ ] Satya, Mukherjee (2008), [The Undirected Incomplete Perfect Phylogeny Problem](https://doi.org/10.1109/tcbb.2007.70218)
+- [ ] Gramm et al. (2009), [On the complexity of SNP block partitioning under the perfect phylogeny model](https://doi.org/10.1016/j.disc.2008.04.002)
+- [ ] Gusfield (2010), [The Multi-State Perfect Phylogeny Problem with Missing and Removable Data: Solutions via Integer-Programming and Chordal Graph Theory](https://doi.org/10.1089/cmb.2009.0200)
+- [ ] Awasthi et al. (2012), [Additive Approximation for Near-Perfect Phylogeny Construction](https://doi.org/10.1007/978-3-642-32512-0_3)
+- [ ] Habib, Stacho (2013), [Unique perfect phylogeny is intractable](https://doi.org/10.1016/j.tcs.2012.12.048)
+- [ ] Bonizzoni et al. (2014), [Explaining evolution via constrained persistent perfect phylogeny.](https://doi.org/10.1186/1471-2164-15-s6-s10)
+- [ ] El-kebir et al. (2016), [Multi-State Perfect Phylogeny Mixture Deconvolution and Applications to Cancer Sequencing](https://arxiv.org/abs/1604.02605)
+- [ ] Kelk, Stamoulis (2017), [A Note on Convex Characters, Fibonacci Numbers and Exponential-Time Algorithms](https://doi.org/10.1016/j.aam.2016.10.003)
+- [ ] Hujdurovic et al. (2018), [Complexity and Algorithms for Finding a Perfect Phylogeny from Mixed Tumor Samples](https://doi.org/10.1109/tcbb.2016.2606620)
+- [ ] Pradhan, El-Kebir (2018), [On the Non-uniqueness of Solutions to the Perfect Phylogeny Mixture Problem](https://doi.org/10.1007/978-3-030-00834-5_16)
+- [ ] Van Iersel, Jones, Kelk (2019), [A Third Strike Against Perfect Phylogeny.](https://doi.org/10.1093/sysbio/syz009)
+- [ ] Ray et al. (2019), [Exact inference under the perfect phylogeny model](https://arxiv.org/abs/1908.08623)
+- [ ] Fernández-Baca, Liu (2019), [Tree Compatibility, Incomplete Directed Perfect Phylogeny, and Dynamic Graph Connectivity: An Experimental Study](https://doi.org/10.3390/a12030053)
+- [ ] Wu (2020), [Accurate and efficient cell lineage tree inference from noisy single cell data: the maximum likelihood perfect phylogeny approach](https://doi.org/10.1093/bioinformatics/btz676)
+- [ ] Bernardini, Bonizzoni, Gawrychowski (2020), [Incomplete Directed Perfect Phylogeny in Linear Time](https://arxiv.org/abs/2010.05644)
+- [ ] Palacios et al. (2021), [Enumeration of binary trees compatible with a perfect phylogeny](https://arxiv.org/abs/2108.04849)
+- [ ] de Vlas (2023), [On the Parameterized Complexity of the Perfect Phylogeny Problem](https://arxiv.org/abs/2305.02800)
+- [ ] Sheu, Wang (2023), [Parameterized Complexity for Finding a Perfect Phylogeny from Mixed Tumor Samples](https://doi.org/10.1137/21m1449269)
+- [ ] Sheu, Wang (2025), [A Kernelization Algorithm for Finding a Perfect Phylogeny From Mixed Tumor Samples.](https://doi.org/10.1109/tcbbio.2025.3568630)
+- [ ] Marangola, Sheikholeslami, Bento (2025), [Constraints on the perfect phylogeny mixture model and their effect on reducing degeneracy](https://arxiv.org/abs/2512.24930)
 
 ### 3. Quartet amalgamation and optimization
 
+- [ ] Ben-Dor et al. (1998), [Constructing Phylogenies from Quartets: Elucidation of Eutherian Superordinal Relationships](https://doi.org/10.1089/cmb.1998.5.377)
+- [ ] Ng, Steel, Wormald (2000), [The difficulty of constructing a leaf-labelled tree including or avoiding given subtrees](https://doi.org/10.1016/s0166-218x(99)00160-2)
+- [ ] Jiang, Kearney, Li (2001), [A polynomial time approximation scheme for inferring evolutionary trees from quartet topologies and its application](https://doi.org/10.1137/s0097539799361683)
 - [ ] Bryant, Steel (2001), [Constructing Optimal Trees from Quartets](https://doi.org/10.1006/jagm.2000.1133)
+- [ ] Gramm, Niedermeier (2001), [Minimum Quartet Inconsistency Is Fixed Parameter Tractable](https://doi.org/10.1007/3-540-48194-x_23)
+- [ ] Chor (2001), [Open Problems](https://ris.utwente.nl/ws/portalfiles/portal/22118491/Pages_from_01311.pdf#page=2)
+- [ ] Gramm, Niedermeier (2003), [A fixed-parameter algorithm for minimum quartet inconsistency](https://doi.org/10.1016/s0022-0000(03)00077-1)
+- [ ] Gramm (2003), [Fixed-Parameter Algorithms for the Consensus Analysis of Genomic Data](https://d-nb.info/973911271/34)
+- [ ] Wu, You, Lin (2005), [A Lookahead Branch-and-Bound Algorithm for the Maximum Quartet Consistency Problem](https://doi.org/10.1007/11557067_6)
+- [ ] Wu, You, Lin (2006), [A polynomial time algorithm for the minimum quartet inconsistency problem with quartet errors](https://doi.org/10.1016/j.ipl.2006.05.013)
+- [ ] Grünewald, Humphries, Semple (2008), [Quartet Compatibility and the Quartet Graph](https://doi.org/10.37236/827)
+- [ ] Snir, Warnow, Rao (2008), [Short Quartet Puzzling: A New Quartet-Based Phylogeny Reconstruction Algorithm](https://doi.org/10.1089/cmb.2007.0103)
+- [ ] Morgado, Marques-Silva (2010), [Combinatorial Optimization Solutions for the Maximum Quartet Consistency Problem](https://doi.org/10.3233/fi-2010-311)
+- [ ] Chang, Lin, Rossmanith (2010), [New Fixed-Parameter Algorithms for the Minimum Quartet Inconsistency Problem](https://doi.org/10.1007/s00224-009-9165-y)
+- [ ] Dowden (2010), [On the maximum size of minimal definitive quartet sets](https://doi.org/10.1016/j.disc.2010.06.002)
+- [ ] Cho, Joe, Kim (2010), [QUARTET CONSISTENCY COUNT METHOD FOR RECONSTRUCTING PHYLOGENETIC TREES](https://doi.org/10.4134/ckms.2010.25.1.149)
+- [ ] Snir, Rao (2010), [Quartets MaxCut: A Divide and Conquer Quartets Algorithm](https://doi.org/10.1109/TCBB.2008.133)
+- [ ] Snir, Yuster (2011), [A Linear Time Approximation Scheme for Maximum Quartet Consistency on Sparse Sampled Inputs](https://doi.org/10.1137/110820555)
+- [ ] Snir, Rao (2012), [Quartet MaxCut: A Fast Algorithm for Amalgamating Quartet Trees](https://doi.org/10.1016/j.ympev.2011.06.021)
 - [ ] Snir, Yuster (2012), [Reconstructing Approximate Phylogenetic Trees from Quartet Samples](https://doi.org/10.1137/11086964X)
+- [ ] Bonet, Linz, St. John (2012), [The Complexity of Finding Multiple Solutions to Betweenness and Quartet Compatibility](https://doi.org/10.1109/tcbb.2011.108)
+- [ ] Brown, Truszkowski (2013), [Fast error-tolerant quartet phylogeny algorithms](https://doi.org/10.1016/j.tcs.2012.02.016)
+- [ ] Reaz, Bayzid, Rahman (2014), [Accurate Phylogenetic Tree Reconstruction from Quartets: A Heuristic Approach](https://doi.org/10.1371/journal.pone.0104008)
+- [ ] Alon, Snir, Yuster (2014), [On the compatibility of quartet trees](https://doi.org/10.1137/130941043)
+- [ ] Avni, Cohen, Snir (2015), [Weighted Quartets Phylogenetics](https://doi.org/10.1093/sysbio/syu087)
+- [ ] Moan, Rusinko (2016), [Combinatorics of linked systems of quartet trees](https://doi.org/10.2140/involve.2016.9.171)
 - [ ] Lafond, Scornavacca (2019), [On the Weighted Quartet Consensus Problem](https://doi.org/10.1016/j.tcs.2018.10.005)
+- [ ] Chatziafratis, Makarychev (2022), [Triplet Reconstruction and all other Phylogenetic CSPs are Approximation Resistant](https://arxiv.org/abs/2212.12765)
+- [ ] Arasti, Mirarab (2024), [Median quartet tree search algorithms using optimal subtree prune and regraft](https://doi.org/10.1186/s13015-024-00257-3)
+- [ ] Lin (2026), [A logarithm-free subexponential algorithm for minimum quartet inconsistency](https://arxiv.org/abs/2611.01569)
+- [ ] random-notes contributors (2026), [How close can two reference taxa be in a compatible quartet supertree?](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/birooted-quartets/paper/birooted_quartets.tex)
+- [ ] random-notes contributors (2026), [Quartet consistency above the random-tree baseline](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/quartet-above-average/paper.tex)
+- [ ] Arvanitakis et al. (2026), [Strong Refutation of Ordering, Phylogenetic, and Ordinary CSPs, and New Satisfiability and Refutation Thresholds for Triplet and Quartet Reconstruction](https://arxiv.org/abs/2607.13817)
+- [ ] Lin (2026), [Strong Testability of Full Quartet Consistency with Polynomial Query Bounds](https://arxiv.org/abs/2608.00987)
+
+### 4. Tree shape and balance
+
+- [ ] Otter (1948), [The Number of Trees](https://users.math.msu.edu/users/magyarp/Math880/Otter-Trees.pdf)
+- [ ] Sackin (1972), [“Good” and “Bad” Phenograms](https://doi.org/10.1093/sysbio/21.2.225)
+- [ ] Colless (1982), [Review of Phylogenetics: The Theory and Practice of Phylogenetic Systematics](https://doi.org/10.2307/2413420)
+- [ ] Shao, Sokal (1990), [Tree Balance](https://doi.org/10.2307/2992186)
+- [ ] Fill, Flajolet, Kapur (2005), [Singularity analysis, Hadamard products, and tree recurrences](https://algo.inria.fr/flajolet/Publications/FiFlKa03.pdf)
+- [ ] Mir, Rosselló, Rotger (2013), [A new balance index for phylogenetic trees](https://doi.org/10.1016/j.mbs.2012.10.005)
+- [ ] Mir, Rotger, Rosselló (2018), [Sound Colless-like Balance Indices for Multifurcating Trees](https://doi.org/10.1371/journal.pone.0203401)
+- [ ] Coronado et al. (2020), [On the Minimum Value of the Colless Index and the Bifurcating Trees That Achieve It](https://doi.org/10.1007/s00285-020-01488-9)
+- [ ] Fischer (2021), [Extremal Values of the Sackin Tree Balance Index](https://doi.org/10.1007/s00026-021-00539-2)
+- [ ] Bartoszek et al. (2021), [Squaring within the Colless index yields a better balance index](https://doi.org/10.1016/j.mbs.2020.108503)
+- [ ] Fischer et al. (2023), [Tree Balance Indices: A Comprehensive Survey](https://doi.org/10.1007/978-3-031-39800-1)
+- [ ] Knüver et al. (2024), [The weighted total cophenetic index: A novel balance index for phylogenetic networks](https://doi.org/10.1016/j.dam.2024.07.037)
+- [ ] Kersting, Wicke, Fischer (2025), [Tree balance in phylogenetic models](https://doi.org/10.1098/rstb.2023.0303)
+- [ ] Bauman, Rosenberg (2026), [Basis statistics for phylogenetic tree shape: tree balance formulas beyond expectations](https://arxiv.org/abs/2610.40894)
+- [ ] Knüver, Fischer (2026), [Revealing the Building Blocks of Tree Balance: Fundamental Units of the Sackin and Colless Indices](https://doi.org/10.1007/s00026-026-00860-8)
+
+### 5. Induced subtrees and decks
+
+- [ ] Czabarka, Székely, Wagner (2017), [Inducibility in binary trees and crossings in random tanglegrams](https://doi.org/10.1137/16m1060741)
+- [ ] van Iersel, Moulton (2018), [Leaf-Reconstructibility of Phylogenetic Networks](https://doi.org/10.1137/17m1111930)
+- [ ] Dossou-Olory (2019), [Leaf-induced subtrees of leaf-Fibonacci trees](https://arxiv.org/abs/1811.06392)
+- [ ] Erdős, van Iersel, Jones (2019), [Not all phylogenetic networks are leaf-reconstructible](https://doi.org/10.1007/s00285-019-01405-9)
+- [ ] Dossou-Olory, Wagner (2019), [On the Inducibility of Small Trees](https://doi.org/10.23638/DMTCS-21-4-13)
+- [ ] Murakami et al. (2019), [Reconstructing Tree-Child Networks from Reticulate-Edge-Deleted Subnetworks](https://doi.org/10.1007/s11538-019-00641-w)
+- [ ] Dossou-Olory, Boadi (2022), [On isomorphism classes of leaf-induced subtrees in topological trees](https://arxiv.org/abs/2206.14287)
+- [ ] Clifton et al. (2023), [Universal rooted phylogenetic tree shapes and universal tanglegrams](https://arxiv.org/abs/2308.06580)
+- [ ] Clifton et al. (2025), [Decks of rooted binary trees](https://doi.org/10.1016/j.ejc.2024.104076)
+- [ ] The-Anh Vu-Le (2026), [The exponential growth constant for leaf-induced shapes of a rooted binary tree](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/leaf-induced-growth/paper/subtree_growth.tex)
+
+### 6. Network structure and enumeration
+
+- [ ] Gusfield, Eddhu, Langley (2004), [The Fine Structure of Galls in Phylogenetic Networks](https://doi.org/10.1287/ijoc.1040.0099)
+- [ ] Baroni, Semple, Steel (2005), [A Framework for Representing Reticulate Evolution](https://doi.org/10.1007/s00026-004-0228-0)
+- [ ] Nakhleh, Wang (2005), [Phylogenetic Networks: Properties and Relationship to Trees and Clusters](https://doi.org/10.1007/11567752_6)
+- [ ] Cecchetti (2007), [Orientability of Phylogenetic Network Graphs](https://www.semanticscholar.org/paper/2089960c2bcb571d61afe531c7c2f1a53c40600e)
+- [ ] Arenas, Valiente, Posada (2008), [Characterization of Reticulate Networks Based on the Coalescent with Recombination](https://doi.org/10.1093/molbev/msn219)
+- [ ] Cardona, Rosselló, Valiente (2008), [Tripartitions do not always discriminate phylogenetic networks](https://doi.org/10.1016/j.mbs.2007.11.003)
+- [ ] van Iersel, Kelk (2009), [A short note on the tractability of constructing phylogenetic networks from clusters](https://arxiv.org/abs/0912.4502)
+- [ ] Willson (2009), [Properties of Normal Phylogenetic Networks](https://doi.org/10.1007/s11538-009-9449-z)
+- [ ] Gambette, Berry, Paul (2009), [The Structure of Level-k Phylogenetic Networks](https://doi.org/10.1007/978-3-642-02441-2_26)
+- [ ] van Iersel, Semple, Steel (2010), [Locating a tree in a phylogenetic network](https://doi.org/10.1016/j.ipl.2010.07.027)
+- [ ] Gambette, Huber (2012), [On encodings of phylogenetic networks of bounded level](https://doi.org/10.1007/s00285-011-0456-y)
+- [ ] Linz, St. John, Semple (2013), [Counting Trees in a Phylogenetic Network Is \#P-Complete](https://doi.org/10.1137/12089394x)
+- [ ] Cordue, Linz, Semple (2014), [Phylogenetic Networks that Display a Tree Twice](https://doi.org/10.1007/s11538-014-0032-x)
+- [ ] Fakcharoenphol, Kumpijit, Putwattana (2015), [A faster algorithm for the tree containment problem for binary nearly stable phylogenetic networks](https://doi.org/10.1109/jcsse.2015.7219820)
+- [ ] McDiarmid, Semple, Welsh (2015), [Counting Phylogenetic Networks](https://doi.org/10.1007/s00026-015-0260-2)
+- [ ] Gambette et al. (2015), [Locating a Tree in a Phylogenetic Network in Quadratic Time](https://doi.org/10.1007/978-3-319-16706-0_12)
+- [ ] Semple (2015), [Phylogenetic Networks with Every Embedded Phylogenetic Tree a Base Tree](https://doi.org/10.1007/s11538-015-0132-2)
+- [ ] Francis, Steel (2015), [Which Phylogenetic Networks are Merely Trees with Additional Arcs?](https://doi.org/10.1093/sysbio/syv037)
+- [ ] Gambette et al. (2016), [Do Branch Lengths Help to Locate a Tree in a Phylogenetic Network?](https://doi.org/10.1007/s11538-016-0199-4)
+- [ ] Zhang (2016), [On Tree-Based Phylogenetic Networks](https://doi.org/10.1089/cmb.2015.0228)
+- [ ] Gunawan, Dasgupta, Zhang (2017), [A decomposition theorem and two algorithms for reticulation-visible networks](https://doi.org/10.1016/j.ic.2016.11.001)
+- [ ] Francis, Huber, Moulton (2017), [Tree-Based Unrooted Phylogenetic Networks](https://doi.org/10.1007/s11538-017-0381-3)
+- [ ] Fuchs, Gittenberger, Mansouri (2018), [Counting phylogenetic networks with few reticulation vertices: tree-child and normal networks](https://arxiv.org/abs/1803.11325)
+- [ ] Gunawan, Lu, Zhang (2018), [Fast Methods for Solving the Cluster Containment Problem for Phylogenetic Networks](https://arxiv.org/abs/1801.04498)
+- [ ] Huber, Moulton, Wu (2018), [Hierarchies from Lowest Stable Ancestors in Nonbinary Phylogenetic Networks](https://doi.org/10.1007/s00357-018-9279-5)
+- [ ] Jetten, van Iersel (2018), [Nonbinary Tree-Based Phylogenetic Networks](https://doi.org/10.1109/tcbb.2016.2615918)
+- [ ] Gambette et al. (2018), [Solving the tree containment problem in linear time for nearly stable phylogenetic networks](https://doi.org/10.1016/j.dam.2017.07.015)
+- [ ] Semple, Simpson (2018), [When is a Phylogenetic Network Simply an Amalgamation of Two Trees?](https://doi.org/10.1007/s11538-018-0463-x)
+- [ ] Zhang (2019), [Clusters, Trees, and Phylogenetic Network Classes](https://doi.org/10.1007/978-3-030-10837-3_12)
+- [ ] Gunawan, Yan, Zhang (2019), [Compression of Phylogenetic Networks and Algorithm for the Tree Containment Problem.](https://doi.org/10.1089/cmb.2018.0220)
+- [ ] Döcker, Linz, Semple (2019), [Displaying trees across two phylogenetic networks](https://doi.org/10.1016/j.tcs.2019.09.003)
+- [ ] Cardona, Zhang (2020), [Counting and enumerating tree-child networks and their subclasses](https://doi.org/10.1016/j.jcss.2020.06.001)
+- [ ] Mansouri (2020), [Counting general phylogenetic networks](https://arxiv.org/abs/2005.14547)
+- [ ] Bouvel, Gambette, Mansouri (2020), [Counting phylogenetic networks of level 1 and 2](https://doi.org/10.1007/s00285-020-01543-5)
+- [ ] Berry, Scornavacca, Weller (2020), [Scanning Phylogenetic Networks Is NP-hard](https://doi.org/10.1007/978-3-030-38919-2_42)
+- [ ] Hayamizu (2021), [A Structure Theorem for Rooted Binary Phylogenetic Networks and Its Implications for Tree-Based Networks](https://doi.org/10.1137/19m1297403)
+- [ ] van Iersel et al. (2021), [A unifying characterization of tree-based networks and orchard networks using cherry covers](https://doi.org/10.1016/j.aam.2021.102222)
+- [ ] Caraceni, Fuchs, Yu (2021), [Bijections for ranked tree-child networks](https://doi.org/10.1016/j.disc.2022.112944)
+- [ ] Pons, Batle (2021), [Combinatorial characterization of a certain class of words and a conjectured connection with general subclasses of phylogenetic tree-child networks](https://doi.org/10.1038/s41598-021-01166-w)
+- [ ] Bai et al. (2021), [Defining phylogenetic networks using ancestral profiles](https://doi.org/10.1016/j.mbs.2021.108537)
+- [ ] Döcker, Linz, Semple (2021), [Display Sets of Normal and Tree-Child Networks](https://doi.org/10.37236/9128)
+- [ ] Francis, Huson, Steel (2021), [Normalising phylogenetic networks](https://doi.org/10.1016/j.ympev.2021.107215)
+- [ ] Fuchs, Yu, Zhang (2021), [On the asymptotic growth of the number of tree-child networks](https://doi.org/10.1016/j.ejc.2020.103278)
+- [ ] Pons, Batle (2021), [On The Exact Counting of Tree-Child Networks](https://doi.org/10.21203/rs.3.rs-605996/v1)
+- [ ] Stufler (2022), [A branching process approach to level‐k phylogenetic networks](https://doi.org/10.1002/rsa.21065)
+- [ ] Kong et al. (2022), [Classes of explicit phylogenetic networks and their biological and mathematical significance](https://doi.org/10.1007/s00285-022-01746-y)
+- [ ] Bienvenu, Lambert, Steel (2022), [Combinatorial and stochastic properties of ranked tree‐child networks](https://doi.org/10.1002/rsa.21048)
+- [ ] Shi et al. (2022), [Improved Fixed-Parameter Algorithm for the Tree Containment Problem on Unrooted Phylogenetic Network.](https://doi.org/10.1109/tcbb.2021.3111660)
+- [ ] Linz, Semple (2022), [Non-essential arcs in phylogenetic networks](https://doi.org/10.1016/j.jcss.2022.02.005)
+- [ ] van Iersel et al. (2022), [Orchard Networks are Trees with Additional Horizontal Arcs](https://doi.org/10.1007/s11538-022-01037-z)
+- [ ] Hellmuth, Schaller, Stadler (2023), [Clustering systems of phylogenetic networks](https://doi.org/10.1007/s12064-023-00398-w)
+- [ ] Huber et al. (2023), [Orienting Undirected Phylogenetic Networks](https://doi.org/10.2139/ssrn.4345059)
+- [ ] Moulton, Wu (2023), [Planar Rooted Phylogenetic Networks](https://doi.org/10.1109/tcbb.2022.3185670)
+- [ ] Markin, Vijendran, Eulenstein (2024), [Bounds on the Treewidth of Level-k Rooted Phylogenetic Networks](https://arxiv.org/abs/2411.13380)
+- [ ] Chang, Fuchs (2024), [Counting Phylogenetic Networks with Few Reticulation Vertices: Galled and Reticulation-Visible Networks](https://doi.org/10.1007/s11538-024-01309-w)
+- [ ] Döcker, Linz, Semple (2024), [Hypercubes and Hamilton cycles of display sets of rooted phylogenetic networks](https://doi.org/10.1016/j.aam.2023.102595)
+- [ ] Fuchs, Liu, Yu (2024), [Limit theorems for patterns in ranked tree‐child networks](https://doi.org/10.1002/rsa.21177)
+- [ ] Döcker, Linz (2024), [On the existence of funneled orientations for classes of rooted phylogenetic networks](https://arxiv.org/abs/2401.05611)
+- [ ] Lafond, Moulton (2024), [Path Partitions of Phylogenetic Networks](https://arxiv.org/abs/2408.06489)
+- [ ] Francis, Marchei, Steel (2024), [Phylogenetic network classes through the lens of expanding covers](https://doi.org/10.1007/s00285-024-02075-y)
+- [ ] Wu, Zhang (2025), [Bounding the number of reticulation events for displaying multiple trees in a phylogenetic network](https://doi.org/10.1016/j.jcss.2025.103657)
+- [ ] Holtgrefe et al. (2026), [Characterizing Semi-directed Phylogenetic Networks and Their Multi-rootable Variants](https://doi.org/10.1007/s12064-025-00453-8)
+- [ ] Francis, Hendriksen (2025), [Counting Spinal Phylogenetic Networks](https://doi.org/10.1007/s11538-026-01624-4)
+- [ ] Pons et al. (2025), [Fence Decompositions and Cherry Covers in Non-Binary Phylogenetic Networks](https://doi.org/10.1109/tcbbio.2025.3587086)
+- [ ] Marchand et al. (2025), [On the Comparison of LGT networks and Tree-based Networks](https://doi.org/10.1101/2025.11.20.689557)
+- [ ] Lindeberg, Hellmuth (2025), [Simplifying and Characterizing DAGs and Phylogenetic Networks via Least Common Ancestor Constraints](https://doi.org/10.1007/s11538-025-01419-z)
+- [ ] van Iersel et al. (2026), [A Class of Unrooted Phylogenetic Networks Inspired by the Properties of Rooted Tree-Child Networks](https://arxiv.org/abs/2603.07000)
+- [ ] Semple, Wicke (2026), [A Sharp Lower Bound for the Number of Phylogenetic Trees Displayed by a Tree-Child Network](https://doi.org/10.1007/s00026-026-00825-x)
+- [ ] Uğurlu, Zhang (2026), [Algorithms for Soft Tree Containment on Tree-Child Networks](https://arxiv.org/abs/2611.11236)
+- [ ] Yu, Zhang (2026), [Asymptotic Counting of Binary Phylogenetic Networks](https://arxiv.org/abs/2605.23126)
+- [ ] Yu et al. (2026), [Exact and Asymptotic Counts of Binary Phylogenetic Networks with a Few Reticulation Events](https://doi.org/10.1177/15578666251400786)
+- [ ] Kollmann, Murakami, Suzuki (2026), [How many cherry-picking sequences are needed to reduce all subtrees of a phylogenetic tree?](https://arxiv.org/abs/2608.19916)
+- [ ] Murakami, Semple (2026), [Note on the Maximum Number of Trees Displayed by a Tree-Child Network](https://arxiv.org/abs/2606.14464)
+- [ ] Urata et al. (2026), [Orientability of undirected phylogenetic networks to a desired class: practical algorithms and application to tree-child orientation](https://doi.org/10.1186/s13015-025-00282-w)
+- [ ] Döcker, Linz (2026), [Orientations without transitive arcs for cubic graphs and phylogenetic networks](https://arxiv.org/abs/2608.28654)
+- [ ] Holtgrefe (2026), [PhyloZoo: a unified framework for phylogenetic network analysis in Python](https://doi.org/10.1093/bioinformatics/btag748)
+- [ ] Suzuki (2026), [Recognizing Level-k-Based Phylogenetic Networks is NP-Complete](https://doi.org/10.1007/s11538-026-01789-y)
+
+### 7. Phylogenetic diversity
+
+- [ ] Faith (1992), [Conservation Evaluation and Phylogenetic Diversity](https://doi.org/10.1016/0006-3207(92)91201-3)
+- [ ] Steel (2005), [Phylogenetic diversity and the greedy algorithm.](https://doi.org/10.1080/10635150590947023)
+- [ ] Wicke, Fischer (2018), [Phylogenetic diversity and biodiversity indices on phylogenetic networks](https://doi.org/10.1016/j.mbs.2018.02.005)
+- [ ] Coronado, Riera, Rosselló (2024), [An interchange property for the rooted phylogenetic subnet diversity on phylogenetic networks](https://doi.org/10.1007/s00285-024-02142-4)
+- [ ] Moulton, Spillner, Wicke (2024), [Phylogenetic Diversity Indices from an Affine and Projective Viewpoint](https://doi.org/10.1007/s11538-024-01332-x)
 
 <!-- END catalog:papers -->
 

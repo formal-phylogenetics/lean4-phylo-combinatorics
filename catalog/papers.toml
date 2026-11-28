@@ -1,16 +1,20 @@
 # The papers of this hub, one [[paper]] per repository to be, grouped by family: the combinatorics
-# of phylogenetic trees and networks, the compatibility of characters and of trees, and the
-# computational complexity of their problems.
+# of phylogenetic trees and networks, the compatibility of characters and of trees, the shape and
+# balance of trees, the reconstruction of trees and networks from their induced subtrees, the
+# structure and enumeration of networks, phylogenetic diversity, and the computational complexity of
+# their problems.
 #
 # Started on 2026-11-25 from the maintainer's division of the collection into hubs of inference and
-# hubs of theory. Authors, years, titles and links were checked against Crossref. Each formalization
-# records the exact citation in its Phase 0, and corrects the entry here.
+# hubs of theory. The families, their papers and the order of the papers in each, by year, are those
+# of the maintainer's catalogue of the field (2026-11-28). The citations of the entries made before
+# it were checked against Crossref; the others are the catalogue's. Each formalization records the
+# exact citation in its Phase 0, and corrects the entry here.
 #
 # Fields of a paper:
 #   id          the repository is lean4-<id>: the method's name in lower case when the paper names
 #               one, otherwise first author and year, with a keyword when two papers would share it
 #   family      the [[family]] it belongs to (each paper is in exactly one)
-#   order       its place in the family, by priority
+#   order       its place in the family, by year
 #   short       the method's name, when it has one
 #   kind        "theory" (a characterization, complexity or approximation theorem),
 #               "theory+algorithm", or "method"
@@ -43,6 +47,22 @@ id = 3
 title = "Quartet amalgamation and optimization"
 priority = "highest"
 
+[[family]]
+id = 4
+title = "Tree shape and balance"
+
+[[family]]
+id = 5
+title = "Induced subtrees and decks"
+
+[[family]]
+id = 6
+title = "Network structure and enumeration"
+
+[[family]]
+id = 7
+title = "Phylogenetic diversity"
+
 # ---------------------------------------------------------------------------------------------
 # 1. Tree characterization, compatibility and reconstruction
 # ---------------------------------------------------------------------------------------------
@@ -63,9 +83,21 @@ covered_by = [
 ]
 
 [[paper]]
-id = "aho1981"
+id = "sattath1977"
 family = 1
 order = 2
+authors = "Sattath, Tversky"
+year = "1977"
+title = "Additive Similarity Trees"
+url = "https://doi.org/10.1007/BF02293654"
+kind = "theory+algorithm"
+root = "Sattath1977"
+status = "todo"
+
+[[paper]]
+id = "aho1981"
+family = 1
+order = 3
 short = "BUILD"
 authors = "Aho et al."
 year = "1981"
@@ -77,22 +109,21 @@ status = "todo"
 note = "A foundation of the collection: its reusable results go to lean4-phylogenetics, and the paper's repository formalizes the rest (docs/CONVENTIONS.md, Section 4)"
 
 [[paper]]
-id = "robinson1981"
+id = "bandelt1992"
 family = 1
-order = 3
-authors = "Robinson, Foulds"
-year = "1981"
-title = "Comparison of Phylogenetic Trees"
-url = "https://doi.org/10.1016/0025-5564(81)90043-2"
+order = 4
+authors = "Bandelt, Dress"
+year = "1992"
+title = "A canonical decomposition theory for metrics on a finite set"
+url = "https://doi.org/10.1016/0001-8708(92)90061-O"
 kind = "theory"
-root = "Robinson1981"
+root = "Bandelt1992"
 status = "todo"
-note = "A foundation of the collection: its reusable results go to lean4-phylogenetics, and the paper's repository formalizes the rest (docs/CONVENTIONS.md, Section 4)"
 
 [[paper]]
 id = "steel1992"
 family = 1
-order = 4
+order = 5
 authors = "Steel"
 year = "1992"
 title = "The Complexity of Reconstructing Trees from Qualitative Characters and Subtrees"
@@ -108,7 +139,7 @@ note = "A foundation of the collection: its reusable results go to lean4-phyloge
 [[paper]]
 id = "warnow1994"
 family = 1
-order = 5
+order = 6
 authors = "Warnow"
 year = "1994"
 title = "Tree Compatibility and Inferring Evolutionary History"
@@ -118,15 +149,375 @@ root = "Warnow1994"
 status = "todo"
 
 [[paper]]
+id = "leclerc1995"
+family = 1
+order = 7
+authors = "Leclerc"
+year = "1995"
+title = "Minimum spanning trees for tree metrics: abridgements and adjustments"
+url = "https://doi.org/10.1007/bf03040856"
+kind = "theory"
+root = "Leclerc1995"
+status = "todo"
+
+[[paper]]
+id = "ng1996"
+family = 1
+order = 8
+authors = "Ng, Wormald"
+year = "1996"
+title = "Reconstruction of rooted trees from subtrees"
+url = "https://doi.org/10.1016/0166-218x(95)00074-2"
+kind = "theory"
+root = "Ng1996"
+status = "todo"
+
+[[paper]]
 id = "henzinger1999"
 family = 1
-order = 6
+order = 9
 authors = "Henzinger, King, Warnow"
 year = "1999"
 title = "Constructing a Tree from Homeomorphic Subtrees, with Applications to Computational Evolutionary Biology"
 url = "https://doi.org/10.1007/PL00009268"
 kind = "theory+algorithm"
 root = "Henzinger1999"
+status = "todo"
+
+[[paper]]
+id = "yang2000"
+family = 1
+order = 10
+authors = "Yang"
+year = "2000"
+title = "Complexity of the simplest phylogenetic estimation problem"
+url = "https://doi.org/10.1098/rspb.2000.0974"
+kind = "theory"
+root = "Yang2000"
+status = "todo"
+
+[[paper]]
+id = "king2003"
+family = 1
+order = 11
+authors = "King, Zhang, Zhou"
+year = "2003"
+title = "On the complexity of distance-based evolutionary tree reconstruction"
+url = "https://www.semanticscholar.org/paper/0ad2bf9b582b43dc15f589cbff690c9805bd8cb8"
+kind = "theory"
+root = "King2003"
+status = "todo"
+
+[[paper]]
+id = "pachter2004-reconstructing"
+family = 1
+order = 12
+authors = "Pachter, Speyer"
+year = "2004"
+title = "Reconstructing Trees from Subtree Weights"
+url = "https://doi.org/10.1016/S0893-9659(04)90095-X"
+kind = "theory"
+root = "Pachter2004Reconstructing"
+status = "todo"
+
+[[paper]]
+id = "yingjun2005"
+family = 1
+order = 13
+authors = "Ying-Jun et al."
+year = "2005"
+title = "INFERRING PHYLOGENETIC RELATIONSHIPS AVOIDING FORBIDDEN ROOTED TRIPLETS"
+url = "https://doi.org/10.1142/9781860947322_0034"
+kind = "theory+algorithm"
+root = "Yingjun2005"
+status = "todo"
+
+[[paper]]
+id = "bryant2006"
+family = 1
+order = 14
+authors = "Bryant, Lagergren"
+year = "2006"
+title = "Compatibility of unrooted phylogenetic trees is FPT"
+url = "https://doi.org/10.1016/j.tcs.2005.10.033"
+kind = "theory"
+root = "Bryant2006"
+status = "todo"
+
+[[paper]]
+id = "steel2007-challenges"
+family = 1
+order = 15
+authors = "Steel"
+year = "2007"
+title = "Phylogenetics: Challenges and Conjectures"
+url = "https://www.math.canterbury.ac.nz/~m.steel/Non_UC/files/research/conjectures_updated.pdf"
+kind = "theory"
+root = "Steel2007Challenges"
+status = "todo"
+
+[[paper]]
+id = "steel2010"
+family = 1
+order = 16
+authors = "Steel, Sanderson"
+year = "2010"
+title = "Characterizing phylogenetically decisive taxon coverage"
+url = "https://doi.org/10.1016/j.aml.2009.08.009"
+kind = "theory"
+root = "Steel2010"
+status = "todo"
+
+[[paper]]
+id = "sanderson2010"
+family = 1
+order = 17
+authors = "Sanderson, McMahon, Steel"
+year = "2010"
+title = "Phylogenomics with incomplete taxon coverage: the limits to inference"
+url = "https://doi.org/10.1186/1471-2148-10-155"
+kind = "theory"
+root = "Sanderson2010"
+status = "todo"
+
+[[paper]]
+id = "guillemot2011"
+family = 1
+order = 18
+authors = "Guillemot, Jansson, Sung"
+year = "2011"
+title = "Computing a Smallest Multilabeled Phylogenetic Tree from Rooted Triplets"
+url = "https://doi.org/10.1109/tcbb.2010.77"
+kind = "theory+algorithm"
+root = "Guillemot2011"
+status = "todo"
+
+[[paper]]
+id = "sanderson2011"
+family = 1
+order = 19
+authors = "Sanderson, McMahon, Steel"
+year = "2011"
+title = "Terraces in Phylogenetic Tree Space"
+url = "https://doi.org/10.1126/science.1206357"
+kind = "theory+algorithm"
+root = "Sanderson2011"
+status = "todo"
+
+[[paper]]
+id = "kleinman2012"
+family = 1
+order = 20
+authors = "Kleinman"
+year = "2012"
+title = "Combinatorial Phylogenetics of Reconstruction Algorithms"
+url = "https://www.semanticscholar.org/paper/5d88e2120969cd0fe10017ad8f664f24c2044ff0"
+kind = "theory"
+root = "Kleinman2012"
+status = "todo"
+
+[[paper]]
+id = "tazehkand2012"
+family = 1
+order = 21
+authors = "Tazehkand, Hashemi, Poormohammadi"
+year = "2012"
+title = "New Algorithms on Rooted Triplet Consistency"
+url = "https://arxiv.org/abs/1205.3532"
+kind = "theory+algorithm"
+root = "Tazehkand2012"
+status = "todo"
+
+[[paper]]
+id = "jansson2012-complexity"
+family = 1
+order = 22
+authors = "Jansson, Lemence, Lingas"
+year = "2012"
+title = "The Complexity of Inferring a Minimally Resolved Phylogenetic Supertree"
+url = "https://doi.org/10.1137/100811489"
+kind = "theory"
+root = "Jansson2012Complexity"
+status = "todo"
+
+[[paper]]
+id = "dress2012"
+family = 1
+order = 23
+authors = "Dress, Huber, Steel"
+year = "2012"
+title = "‘Lassoing’ a phylogenetic tree I: basic properties, shellings, and covers"
+url = "https://doi.org/10.1007/s00285-011-0450-4"
+kind = "theory"
+root = "Dress2012"
+status = "todo"
+
+[[paper]]
+id = "huber2013"
+family = 1
+order = 24
+authors = "Huber, Popescu"
+year = "2013"
+title = "Lassoing and corralling rooted phylogenetic trees."
+url = "https://doi.org/10.1007/s11538-013-9815-8"
+kind = "theory"
+root = "Huber2013"
+status = "todo"
+
+[[paper]]
+id = "huber2014"
+family = 1
+order = 25
+authors = "Huber, Steel"
+year = "2014"
+title = "Tree Reconstruction from Triplet Cover Distances"
+url = "https://doi.org/10.37236/3388"
+kind = "theory+algorithm"
+root = "Huber2014"
+status = "todo"
+
+[[paper]]
+id = "warnow2017"
+family = 1
+order = 26
+authors = "Warnow"
+year = "2017"
+title = "Computational Phylogenetics: An Introduction to Designing Methods for Phylogeny Estimation"
+url = "https://doi.org/10.1017/9781316882313"
+kind = "theory"
+root = "Warnow2017"
+status = "todo"
+
+[[paper]]
+id = "huber2017-minimum"
+family = 1
+order = 27
+authors = "Huber, Moulton, Steel"
+year = "2017"
+title = "Minimum triplet covers of binary phylogenetic X-trees"
+url = "https://doi.org/10.1007/s00285-017-1117-6"
+kind = "theory"
+root = "Huber2017Minimum"
+status = "todo"
+
+[[paper]]
+id = "grunewald2018"
+family = 1
+order = 28
+authors = "Grünewald et al."
+year = "2018"
+title = "Combinatorial properties of triplet covers for binary trees"
+url = "https://doi.org/10.1016/j.aam.2018.04.002"
+kind = "theory"
+root = "Grunewald2018"
+status = "todo"
+
+[[paper]]
+id = "bordewich2020"
+family = 1
+order = 29
+authors = "Bordewich et al."
+year = "2020"
+title = "Algorithms and Complexity in Phylogenetics"
+url = "https://doi.org/10.4230/DagRep.9.10.134"
+kind = "theory"
+root = "Bordewich2020"
+status = "todo"
+
+[[paper]]
+id = "parvini2020"
+family = 1
+order = 30
+authors = "Parvini, Braught, Fernández-Baca"
+year = "2020"
+title = "Checking Phylogenetic Decisiveness in Theory and in Practice"
+url = "https://arxiv.org/abs/2002.09722"
+kind = "theory+algorithm"
+root = "Parvini2020"
+status = "todo"
+
+[[paper]]
+id = "delucchi2020"
+family = 1
+order = 31
+authors = "Delucchi, Hoessly, Paolini"
+year = "2020"
+title = "Impossibility Results on Stability of Phylogenetic Consensus Methods"
+url = "https://doi.org/10.1093/sysbio/syz071"
+kind = "theory"
+root = "Delucchi2020"
+status = "todo"
+
+[[paper]]
+id = "farah2020"
+family = 1
+order = 32
+authors = "Farah et al."
+year = "2020"
+title = "Phylogenomic terraces: presence and implication in species tree estimation from gene trees"
+url = "https://doi.org/10.1101/2020.04.19.048843"
+kind = "theory"
+root = "Farah2020"
+status = "todo"
+
+[[paper]]
+id = "parvini2021"
+family = 1
+order = 33
+authors = "Parvini, Fernández-Baca"
+year = "2021"
+title = "Exact Algorithms for No-Rainbow Coloring and Phylogenetic Decisiveness"
+url = "https://arxiv.org/abs/2104.02103"
+kind = "theory+algorithm"
+root = "Parvini2021"
+status = "todo"
+
+[[paper]]
+id = "farah2021"
+family = 1
+order = 34
+authors = "Farah et al."
+year = "2021"
+title = "Species Tree Estimation from Gene Trees by Minimizing Deep Coalescence and Maximizing Quartet Consistency: A Comparative Study and the Presence of Pseudo Species Tree Terraces"
+url = "https://doi.org/10.1093/sysbio/syab026"
+kind = "theory"
+root = "Farah2021"
+status = "todo"
+
+[[paper]]
+id = "habib2024"
+family = 1
+order = 35
+authors = "Habib et al."
+year = "2024"
+title = "Terraces in species tree inference from gene trees"
+url = "https://doi.org/10.1186/s12862-024-02309-z"
+kind = "theory"
+root = "Habib2024"
+status = "todo"
+
+[[paper]]
+id = "fischer2025-perfect"
+family = 1
+order = 36
+authors = "Fischer, Pott"
+year = "2025"
+title = "Perfect Taxon Sampling and Fixing Taxon Traceability: Introducing a Class of Phylogenetically Decisive Collections of Taxon Sets"
+url = "https://doi.org/10.1007/s11538-025-01457-7"
+kind = "theory+algorithm"
+root = "Fischer2025Perfect"
+status = "todo"
+
+[[paper]]
+id = "decisive-locus-threshold"
+family = 1
+order = 37
+authors = "random-notes contributors"
+year = "2026"
+title = "The last covered triple determines phylogenetic decisiveness"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/decisive-locus-threshold/paper.tex"
+kind = "theory"
+root = "DecisiveLocusThreshold"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -182,9 +573,21 @@ root = "Bodlaender1992"
 status = "todo"
 
 [[paper]]
-id = "kannan1994"
+id = "agarwala1994"
 family = 2
 order = 5
+authors = "Agarwala, Fernández-Baca"
+year = "1994"
+title = "A Polynomial-Time Algorithm for the Perfect Phylogeny Problem When the Number of Character States Is Fixed"
+url = "https://doi.org/10.1137/S0097539793244587"
+kind = "theory+algorithm"
+root = "Agarwala1994"
+status = "todo"
+
+[[paper]]
+id = "kannan1994"
+family = 2
+order = 6
 authors = "Kannan, Warnow"
 year = "1994"
 title = "Inferring Evolutionary History from DNA Sequences"
@@ -196,25 +599,13 @@ status = "todo"
 [[paper]]
 id = "mcmorris1994"
 family = 2
-order = 6
+order = 7
 authors = "McMorris, Warnow, Wimer"
 year = "1994"
 title = "Triangulating Vertex-Colored Graphs"
 url = "https://doi.org/10.1137/S0895480192229273"
 kind = "theory+algorithm"
 root = "Mcmorris1994"
-status = "todo"
-
-[[paper]]
-id = "agarwala1994"
-family = 2
-order = 7
-authors = "Agarwala, Fernández-Baca"
-year = "1994"
-title = "A Polynomial-Time Algorithm for the Perfect Phylogeny Problem When the Number of Character States Is Fixed"
-url = "https://doi.org/10.1137/S0097539793244587"
-kind = "theory+algorithm"
-root = "Agarwala1994"
 status = "todo"
 
 [[paper]]
@@ -242,9 +633,129 @@ root = "Bodlaender2000"
 status = "todo"
 
 [[paper]]
-id = "gusfield2007"
+id = "gusfield2002"
 family = 2
 order = 10
+authors = "Gusfield"
+year = "2002"
+title = "Haplotyping as perfect phylogeny"
+url = "https://doi.org/10.1145/565196.565218"
+kind = "theory+algorithm"
+root = "Gusfield2002"
+status = "todo"
+
+[[paper]]
+id = "eskin2003"
+family = 2
+order = 11
+authors = "Eskin, Halperin, Karp"
+year = "2003"
+title = "Efficient reconstruction of haplotype structure via perfect phylogeny."
+url = "https://doi.org/10.1142/s0219720003000174"
+kind = "theory+algorithm"
+root = "Eskin2003"
+status = "todo"
+
+[[paper]]
+id = "bafna2003"
+family = 2
+order = 12
+authors = "Bafna et al."
+year = "2003"
+title = "Haplotyping as Perfect Phylogeny: A Direct Approach"
+url = "https://doi.org/10.1089/10665270360688048"
+kind = "theory+algorithm"
+root = "Bafna2003"
+status = "todo"
+
+[[paper]]
+id = "chung2003"
+family = 2
+order = 13
+authors = "Chung, Gusfield"
+year = "2003"
+title = "Perfect phylogeny haplotyper: haplotype inferral using a tree model"
+url = "https://doi.org/10.1093/bioinformatics/btg078"
+kind = "theory+algorithm"
+root = "Chung2003"
+status = "todo"
+
+[[paper]]
+id = "bafna2004"
+family = 2
+order = 14
+authors = "Bafna et al."
+year = "2004"
+title = "A Note on Efficient Computation of Haplotypes via Perfect Phylogeny"
+url = "https://doi.org/10.1089/cmb.2004.11.858"
+kind = "theory+algorithm"
+root = "Bafna2004"
+status = "todo"
+
+[[paper]]
+id = "vijayasatya2005"
+family = 2
+order = 15
+authors = "VijayaSatya, Mukherjee"
+year = "2005"
+title = "An efficient algorithm for perfect phylogeny haplotyping"
+url = "https://doi.org/10.1109/csb.2005.12"
+kind = "theory+algorithm"
+root = "Vijayasatya2005"
+status = "todo"
+
+[[paper]]
+id = "gad2005"
+family = 2
+order = 16
+authors = "Gad, Ron"
+year = "2005"
+title = "THE INCOMPLETE PERFECT PHYLOGENY HAPLOTYPE PROBLEM"
+url = "https://doi.org/10.1142/s0219720005001090"
+kind = "theory"
+root = "Gad2005"
+status = "todo"
+
+[[paper]]
+id = "ding2006"
+family = 2
+order = 17
+authors = "Ding, Filkov, Gusfield"
+year = "2006"
+title = "A Linear-Time Algorithm for the Perfect Phylogeny Haplotyping (PPH) Problem"
+url = "https://doi.org/10.1089/cmb.2006.13.522"
+kind = "theory+algorithm"
+root = "Ding2006"
+status = "todo"
+
+[[paper]]
+id = "vijayasatya2006"
+family = 2
+order = 18
+authors = "Vijayasatya, Mukherjee"
+year = "2006"
+title = "An Optimal Algorithm for Perfect Phylogeny Haplotyping"
+url = "https://doi.org/10.1089/cmb.2006.13.897"
+kind = "theory+algorithm"
+root = "Vijayasatya2006"
+status = "todo"
+
+[[paper]]
+id = "blelloch2006"
+family = 2
+order = 19
+authors = "Blelloch et al."
+year = "2006"
+title = "Fixed Parameter Tractability of Binary Near-Perfect Phylogenetic Tree Reconstruction"
+url = "https://doi.org/10.1007/11786986_58"
+kind = "theory+algorithm"
+root = "Blelloch2006"
+status = "todo"
+
+[[paper]]
+id = "gusfield2007"
+family = 2
+order = 20
 authors = "Gusfield, Bansal, Bafna, Song"
 year = "2007"
 title = "A Decomposition Theory for Phylogenetic Networks and Incompatible Characters"
@@ -255,14 +766,302 @@ status = "formalized"
 commit = "bd3940001c6f030816f13191b348596763b1f146"
 note = "The source of blobs: the papers on the tree of blobs cite it (lean4-phylo-tree-of-blobs, docs/OVERVIEW.md)."
 
+[[paper]]
+id = "vaniersel2008"
+family = 2
+order = 21
+authors = "van Iersel et al."
+year = "2008"
+title = "Shorelines of islands of tractability: algorithms for parsimony and minimum perfect phylogeny haplotyping problems."
+url = "https://doi.org/10.1109/tcbb.2007.70232"
+kind = "theory+algorithm"
+root = "Vaniersel2008"
+status = "todo"
+
+[[paper]]
+id = "satya2008"
+family = 2
+order = 22
+authors = "Satya, Mukherjee"
+year = "2008"
+title = "The Undirected Incomplete Perfect Phylogeny Problem"
+url = "https://doi.org/10.1109/tcbb.2007.70218"
+kind = "theory+algorithm"
+root = "Satya2008"
+status = "todo"
+
+[[paper]]
+id = "gramm2009"
+family = 2
+order = 23
+authors = "Gramm et al."
+year = "2009"
+title = "On the complexity of SNP block partitioning under the perfect phylogeny model"
+url = "https://doi.org/10.1016/j.disc.2008.04.002"
+kind = "theory"
+root = "Gramm2009"
+status = "todo"
+
+[[paper]]
+id = "gusfield2010"
+family = 2
+order = 24
+authors = "Gusfield"
+year = "2010"
+title = "The Multi-State Perfect Phylogeny Problem with Missing and Removable Data: Solutions via Integer-Programming and Chordal Graph Theory"
+url = "https://doi.org/10.1089/cmb.2009.0200"
+kind = "theory+algorithm"
+root = "Gusfield2010"
+status = "todo"
+
+[[paper]]
+id = "awasthi2012"
+family = 2
+order = 25
+authors = "Awasthi et al."
+year = "2012"
+title = "Additive Approximation for Near-Perfect Phylogeny Construction"
+url = "https://doi.org/10.1007/978-3-642-32512-0_3"
+kind = "theory+algorithm"
+root = "Awasthi2012"
+status = "todo"
+
+[[paper]]
+id = "habib2013"
+family = 2
+order = 26
+authors = "Habib, Stacho"
+year = "2013"
+title = "Unique perfect phylogeny is intractable"
+url = "https://doi.org/10.1016/j.tcs.2012.12.048"
+kind = "theory"
+root = "Habib2013"
+status = "todo"
+
+[[paper]]
+id = "bonizzoni2014"
+family = 2
+order = 27
+authors = "Bonizzoni et al."
+year = "2014"
+title = "Explaining evolution via constrained persistent perfect phylogeny."
+url = "https://doi.org/10.1186/1471-2164-15-s6-s10"
+kind = "theory+algorithm"
+root = "Bonizzoni2014"
+status = "todo"
+
+[[paper]]
+id = "elkebir2016"
+family = 2
+order = 28
+authors = "El-kebir et al."
+year = "2016"
+title = "Multi-State Perfect Phylogeny Mixture Deconvolution and Applications to Cancer Sequencing"
+url = "https://arxiv.org/abs/1604.02605"
+kind = "theory+algorithm"
+root = "Elkebir2016"
+status = "todo"
+
+[[paper]]
+id = "kelk2017"
+family = 2
+order = 29
+authors = "Kelk, Stamoulis"
+year = "2017"
+title = "A Note on Convex Characters, Fibonacci Numbers and Exponential-Time Algorithms"
+url = "https://doi.org/10.1016/j.aam.2016.10.003"
+kind = "theory+algorithm"
+root = "Kelk2017"
+status = "todo"
+
+[[paper]]
+id = "hujdurovic2018"
+family = 2
+order = 30
+authors = "Hujdurovic et al."
+year = "2018"
+title = "Complexity and Algorithms for Finding a Perfect Phylogeny from Mixed Tumor Samples"
+url = "https://doi.org/10.1109/tcbb.2016.2606620"
+kind = "theory+algorithm"
+root = "Hujdurovic2018"
+status = "todo"
+
+[[paper]]
+id = "pradhan2018"
+family = 2
+order = 31
+authors = "Pradhan, El-Kebir"
+year = "2018"
+title = "On the Non-uniqueness of Solutions to the Perfect Phylogeny Mixture Problem"
+url = "https://doi.org/10.1007/978-3-030-00834-5_16"
+kind = "theory"
+root = "Pradhan2018"
+status = "todo"
+
+[[paper]]
+id = "vaniersel2019-third"
+family = 2
+order = 32
+authors = "Van Iersel, Jones, Kelk"
+year = "2019"
+title = "A Third Strike Against Perfect Phylogeny."
+url = "https://doi.org/10.1093/sysbio/syz009"
+kind = "theory"
+root = "Vaniersel2019Third"
+status = "todo"
+
+[[paper]]
+id = "ray2019"
+family = 2
+order = 33
+authors = "Ray et al."
+year = "2019"
+title = "Exact inference under the perfect phylogeny model"
+url = "https://arxiv.org/abs/1908.08623"
+kind = "theory+algorithm"
+root = "Ray2019"
+status = "todo"
+
+[[paper]]
+id = "fernandezbaca2019"
+family = 2
+order = 34
+authors = "Fernández-Baca, Liu"
+year = "2019"
+title = "Tree Compatibility, Incomplete Directed Perfect Phylogeny, and Dynamic Graph Connectivity: An Experimental Study"
+url = "https://doi.org/10.3390/a12030053"
+kind = "method"
+root = "Fernandezbaca2019"
+status = "todo"
+
+[[paper]]
+id = "wu2020"
+family = 2
+order = 35
+authors = "Wu"
+year = "2020"
+title = "Accurate and efficient cell lineage tree inference from noisy single cell data: the maximum likelihood perfect phylogeny approach"
+url = "https://doi.org/10.1093/bioinformatics/btz676"
+kind = "method"
+root = "Wu2020"
+status = "todo"
+
+[[paper]]
+id = "bernardini2020"
+family = 2
+order = 36
+authors = "Bernardini, Bonizzoni, Gawrychowski"
+year = "2020"
+title = "Incomplete Directed Perfect Phylogeny in Linear Time"
+url = "https://arxiv.org/abs/2010.05644"
+kind = "theory+algorithm"
+root = "Bernardini2020"
+status = "todo"
+
+[[paper]]
+id = "palacios2021"
+family = 2
+order = 37
+authors = "Palacios et al."
+year = "2021"
+title = "Enumeration of binary trees compatible with a perfect phylogeny"
+url = "https://arxiv.org/abs/2108.04849"
+kind = "theory+algorithm"
+root = "Palacios2021"
+status = "todo"
+
+[[paper]]
+id = "devlas2023"
+family = 2
+order = 38
+authors = "de Vlas"
+year = "2023"
+title = "On the Parameterized Complexity of the Perfect Phylogeny Problem"
+url = "https://arxiv.org/abs/2305.02800"
+kind = "theory"
+root = "Devlas2023"
+status = "todo"
+
+[[paper]]
+id = "sheu2023"
+family = 2
+order = 39
+authors = "Sheu, Wang"
+year = "2023"
+title = "Parameterized Complexity for Finding a Perfect Phylogeny from Mixed Tumor Samples"
+url = "https://doi.org/10.1137/21m1449269"
+kind = "theory+algorithm"
+root = "Sheu2023"
+status = "todo"
+
+[[paper]]
+id = "sheu2025"
+family = 2
+order = 40
+authors = "Sheu, Wang"
+year = "2025"
+title = "A Kernelization Algorithm for Finding a Perfect Phylogeny From Mixed Tumor Samples."
+url = "https://doi.org/10.1109/tcbbio.2025.3568630"
+kind = "theory+algorithm"
+root = "Sheu2025"
+status = "todo"
+
+[[paper]]
+id = "marangola2025"
+family = 2
+order = 41
+authors = "Marangola, Sheikholeslami, Bento"
+year = "2025"
+title = "Constraints on the perfect phylogeny mixture model and their effect on reducing degeneracy"
+url = "https://arxiv.org/abs/2512.24930"
+kind = "theory+algorithm"
+root = "Marangola2025"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 3. Quartet amalgamation and optimization
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "bryant2001"
+id = "bendor1998"
 family = 3
 order = 1
+authors = "Ben-Dor et al."
+year = "1998"
+title = "Constructing Phylogenies from Quartets: Elucidation of Eutherian Superordinal Relationships"
+url = "https://doi.org/10.1089/cmb.1998.5.377"
+kind = "theory"
+root = "Bendor1998"
+status = "todo"
+
+[[paper]]
+id = "ng2000"
+family = 3
+order = 2
+authors = "Ng, Steel, Wormald"
+year = "2000"
+title = "The difficulty of constructing a leaf-labelled tree including or avoiding given subtrees"
+url = "https://doi.org/10.1016/s0166-218x(99)00160-2"
+kind = "theory"
+root = "Ng2000"
+status = "todo"
+
+[[paper]]
+id = "jiang2001"
+family = 3
+order = 3
+authors = "Jiang, Kearney, Li"
+year = "2001"
+title = "A polynomial time approximation scheme for inferring evolutionary trees from quartet topologies and its application"
+url = "https://doi.org/10.1137/s0097539799361683"
+kind = "theory+algorithm"
+root = "Jiang2001"
+status = "todo"
+
+[[paper]]
+id = "bryant2001"
+family = 3
+order = 4
 authors = "Bryant, Steel"
 year = "2001"
 title = "Constructing Optimal Trees from Quartets"
@@ -272,9 +1071,191 @@ root = "Bryant2001"
 status = "todo"
 
 [[paper]]
+id = "gramm2001"
+family = 3
+order = 5
+authors = "Gramm, Niedermeier"
+year = "2001"
+title = "Minimum Quartet Inconsistency Is Fixed Parameter Tractable"
+url = "https://doi.org/10.1007/3-540-48194-x_23"
+kind = "theory+algorithm"
+root = "Gramm2001"
+status = "todo"
+
+[[paper]]
+id = "chor2001"
+family = 3
+order = 6
+authors = "Chor"
+year = "2001"
+title = "Open Problems"
+url = "https://ris.utwente.nl/ws/portalfiles/portal/22118491/Pages_from_01311.pdf#page=2"
+kind = "theory"
+root = "Chor2001"
+status = "todo"
+
+[[paper]]
+id = "gramm2003-fixedparameter"
+family = 3
+order = 7
+authors = "Gramm, Niedermeier"
+year = "2003"
+title = "A fixed-parameter algorithm for minimum quartet inconsistency"
+url = "https://doi.org/10.1016/s0022-0000(03)00077-1"
+kind = "theory+algorithm"
+root = "Gramm2003Fixedparameter"
+status = "todo"
+
+[[paper]]
+id = "gramm2003-consensus"
+family = 3
+order = 8
+authors = "Gramm"
+year = "2003"
+title = "Fixed-Parameter Algorithms for the Consensus Analysis of Genomic Data"
+url = "https://d-nb.info/973911271/34"
+kind = "theory+algorithm"
+root = "Gramm2003Consensus"
+status = "todo"
+
+[[paper]]
+id = "wu2005"
+family = 3
+order = 9
+authors = "Wu, You, Lin"
+year = "2005"
+title = "A Lookahead Branch-and-Bound Algorithm for the Maximum Quartet Consistency Problem"
+url = "https://doi.org/10.1007/11557067_6"
+kind = "theory+algorithm"
+root = "Wu2005"
+status = "todo"
+
+[[paper]]
+id = "wu2006"
+family = 3
+order = 10
+authors = "Wu, You, Lin"
+year = "2006"
+title = "A polynomial time algorithm for the minimum quartet inconsistency problem with quartet errors"
+url = "https://doi.org/10.1016/j.ipl.2006.05.013"
+kind = "theory+algorithm"
+root = "Wu2006"
+status = "todo"
+
+[[paper]]
+id = "grunewald2008"
+family = 3
+order = 11
+authors = "Grünewald, Humphries, Semple"
+year = "2008"
+title = "Quartet Compatibility and the Quartet Graph"
+url = "https://doi.org/10.37236/827"
+kind = "theory"
+root = "Grunewald2008"
+status = "todo"
+
+[[paper]]
+id = "snir2008"
+family = 3
+order = 12
+authors = "Snir, Warnow, Rao"
+year = "2008"
+title = "Short Quartet Puzzling: A New Quartet-Based Phylogeny Reconstruction Algorithm"
+url = "https://doi.org/10.1089/cmb.2007.0103"
+kind = "method"
+root = "Snir2008"
+status = "todo"
+
+[[paper]]
+id = "morgado2010"
+family = 3
+order = 13
+authors = "Morgado, Marques-Silva"
+year = "2010"
+title = "Combinatorial Optimization Solutions for the Maximum Quartet Consistency Problem"
+url = "https://doi.org/10.3233/fi-2010-311"
+kind = "theory+algorithm"
+root = "Morgado2010"
+status = "todo"
+
+[[paper]]
+id = "chang2010"
+family = 3
+order = 14
+authors = "Chang, Lin, Rossmanith"
+year = "2010"
+title = "New Fixed-Parameter Algorithms for the Minimum Quartet Inconsistency Problem"
+url = "https://doi.org/10.1007/s00224-009-9165-y"
+kind = "theory+algorithm"
+root = "Chang2010"
+status = "todo"
+
+[[paper]]
+id = "dowden2010"
+family = 3
+order = 15
+authors = "Dowden"
+year = "2010"
+title = "On the maximum size of minimal definitive quartet sets"
+url = "https://doi.org/10.1016/j.disc.2010.06.002"
+kind = "theory"
+root = "Dowden2010"
+status = "todo"
+
+[[paper]]
+id = "cho2010"
+family = 3
+order = 16
+authors = "Cho, Joe, Kim"
+year = "2010"
+title = "QUARTET CONSISTENCY COUNT METHOD FOR RECONSTRUCTING PHYLOGENETIC TREES"
+url = "https://doi.org/10.4134/ckms.2010.25.1.149"
+kind = "theory+algorithm"
+root = "Cho2010"
+status = "todo"
+
+[[paper]]
+id = "qmc"
+family = 3
+order = 17
+short = "QMC"
+authors = "Snir, Rao"
+year = "2010"
+title = "Quartets MaxCut: A Divide and Conquer Quartets Algorithm"
+url = "https://doi.org/10.1109/TCBB.2008.133"
+kind = "method"
+root = "Qmc"
+status = "todo"
+
+[[paper]]
+id = "snir2011"
+family = 3
+order = 18
+authors = "Snir, Yuster"
+year = "2011"
+title = "A Linear Time Approximation Scheme for Maximum Quartet Consistency on Sparse Sampled Inputs"
+url = "https://doi.org/10.1137/110820555"
+kind = "theory+algorithm"
+root = "Snir2011"
+status = "todo"
+
+[[paper]]
+id = "qmc-fast"
+family = 3
+order = 19
+authors = "Snir, Rao"
+year = "2012"
+title = "Quartet MaxCut: A Fast Algorithm for Amalgamating Quartet Trees"
+url = "https://doi.org/10.1016/j.ympev.2011.06.021"
+kind = "method"
+root = "QmcFast"
+status = "todo"
+builds_on = ["qmc"]
+
+[[paper]]
 id = "snir2012"
 family = 3
-order = 2
+order = 20
 authors = "Snir, Yuster"
 year = "2012"
 title = "Reconstructing Approximate Phylogenetic Trees from Quartet Samples"
@@ -284,13 +1265,1473 @@ root = "Snir2012"
 status = "todo"
 
 [[paper]]
+id = "bonet2012"
+family = 3
+order = 21
+authors = "Bonet, Linz, St. John"
+year = "2012"
+title = "The Complexity of Finding Multiple Solutions to Betweenness and Quartet Compatibility"
+url = "https://doi.org/10.1109/tcbb.2011.108"
+kind = "theory"
+root = "Bonet2012"
+status = "todo"
+
+[[paper]]
+id = "brown2013"
+family = 3
+order = 22
+authors = "Brown, Truszkowski"
+year = "2013"
+title = "Fast error-tolerant quartet phylogeny algorithms"
+url = "https://doi.org/10.1016/j.tcs.2012.02.016"
+kind = "theory+algorithm"
+root = "Brown2013"
+status = "todo"
+
+[[paper]]
+id = "qfm"
+family = 3
+order = 23
+short = "QFM"
+authors = "Reaz, Bayzid, Rahman"
+year = "2014"
+title = "Accurate Phylogenetic Tree Reconstruction from Quartets: A Heuristic Approach"
+url = "https://doi.org/10.1371/journal.pone.0104008"
+kind = "method"
+root = "Qfm"
+status = "todo"
+
+[[paper]]
+id = "alon2014"
+family = 3
+order = 24
+authors = "Alon, Snir, Yuster"
+year = "2014"
+title = "On the compatibility of quartet trees"
+url = "https://doi.org/10.1137/130941043"
+kind = "theory"
+root = "Alon2014"
+status = "todo"
+
+[[paper]]
+id = "wqmc"
+family = 3
+order = 25
+short = "wQMC"
+authors = "Avni, Cohen, Snir"
+year = "2015"
+title = "Weighted Quartets Phylogenetics"
+url = "https://doi.org/10.1093/sysbio/syu087"
+kind = "method"
+root = "Wqmc"
+status = "todo"
+builds_on = ["qmc"]
+
+[[paper]]
+id = "moan2016"
+family = 3
+order = 26
+authors = "Moan, Rusinko"
+year = "2016"
+title = "Combinatorics of linked systems of quartet trees"
+url = "https://doi.org/10.2140/involve.2016.9.171"
+kind = "theory"
+root = "Moan2016"
+status = "todo"
+
+[[paper]]
 id = "lafond2019"
 family = 3
-order = 3
+order = 27
 authors = "Lafond, Scornavacca"
 year = "2019"
 title = "On the Weighted Quartet Consensus Problem"
 url = "https://doi.org/10.1016/j.tcs.2018.10.005"
 kind = "theory"
 root = "Lafond2019"
+status = "todo"
+
+[[paper]]
+id = "chatziafratis2022"
+family = 3
+order = 28
+authors = "Chatziafratis, Makarychev"
+year = "2022"
+title = "Triplet Reconstruction and all other Phylogenetic CSPs are Approximation Resistant"
+url = "https://arxiv.org/abs/2212.12765"
+kind = "theory"
+root = "Chatziafratis2022"
+status = "todo"
+
+[[paper]]
+id = "arasti2024"
+family = 3
+order = 29
+authors = "Arasti, Mirarab"
+year = "2024"
+title = "Median quartet tree search algorithms using optimal subtree prune and regraft"
+url = "https://doi.org/10.1186/s13015-024-00257-3"
+kind = "theory+algorithm"
+root = "Arasti2024"
+status = "todo"
+
+[[paper]]
+id = "lin2026-logarithmfree"
+family = 3
+order = 30
+authors = "Lin"
+year = "2026"
+title = "A logarithm-free subexponential algorithm for minimum quartet inconsistency"
+url = "https://arxiv.org/abs/2611.01569"
+kind = "theory+algorithm"
+root = "Lin2026Logarithmfree"
+status = "todo"
+
+[[paper]]
+id = "birooted-quartets"
+family = 3
+order = 31
+authors = "random-notes contributors"
+year = "2026"
+title = "How close can two reference taxa be in a compatible quartet supertree?"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/birooted-quartets/paper/birooted_quartets.tex"
+kind = "theory+algorithm"
+root = "BirootedQuartets"
+status = "todo"
+
+[[paper]]
+id = "quartet-above-average"
+family = 3
+order = 32
+authors = "random-notes contributors"
+year = "2026"
+title = "Quartet consistency above the random-tree baseline"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/quartet-above-average/paper.tex"
+kind = "theory+algorithm"
+root = "QuartetAboveAverage"
+status = "todo"
+
+[[paper]]
+id = "arvanitakis2026-strong"
+family = 3
+order = 33
+authors = "Arvanitakis et al."
+year = "2026"
+title = "Strong Refutation of Ordering, Phylogenetic, and Ordinary CSPs, and New Satisfiability and Refutation Thresholds for Triplet and Quartet Reconstruction"
+url = "https://arxiv.org/abs/2607.13817"
+kind = "theory"
+root = "Arvanitakis2026Strong"
+status = "todo"
+
+[[paper]]
+id = "lin2026-strong"
+family = 3
+order = 34
+authors = "Lin"
+year = "2026"
+title = "Strong Testability of Full Quartet Consistency with Polynomial Query Bounds"
+url = "https://arxiv.org/abs/2608.00987"
+kind = "theory"
+root = "Lin2026Strong"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 4. Tree shape and balance
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "otter1948"
+family = 4
+order = 1
+authors = "Otter"
+year = "1948"
+title = "The Number of Trees"
+url = "https://users.math.msu.edu/users/magyarp/Math880/Otter-Trees.pdf"
+kind = "theory"
+root = "Otter1948"
+status = "todo"
+
+[[paper]]
+id = "sackin1972"
+family = 4
+order = 2
+authors = "Sackin"
+year = "1972"
+title = "“Good” and “Bad” Phenograms"
+url = "https://doi.org/10.1093/sysbio/21.2.225"
+kind = "method"
+root = "Sackin1972"
+status = "todo"
+
+[[paper]]
+id = "colless1982"
+family = 4
+order = 3
+authors = "Colless"
+year = "1982"
+title = "Review of Phylogenetics: The Theory and Practice of Phylogenetic Systematics"
+url = "https://doi.org/10.2307/2413420"
+kind = "method"
+root = "Colless1982"
+status = "todo"
+
+[[paper]]
+id = "shao1990"
+family = 4
+order = 4
+authors = "Shao, Sokal"
+year = "1990"
+title = "Tree Balance"
+url = "https://doi.org/10.2307/2992186"
+kind = "theory"
+root = "Shao1990"
+status = "todo"
+
+[[paper]]
+id = "fill2005"
+family = 4
+order = 5
+authors = "Fill, Flajolet, Kapur"
+year = "2005"
+title = "Singularity analysis, Hadamard products, and tree recurrences"
+url = "https://algo.inria.fr/flajolet/Publications/FiFlKa03.pdf"
+kind = "theory"
+root = "Fill2005"
+status = "todo"
+
+[[paper]]
+id = "mir2013"
+family = 4
+order = 6
+authors = "Mir, Rosselló, Rotger"
+year = "2013"
+title = "A new balance index for phylogenetic trees"
+url = "https://doi.org/10.1016/j.mbs.2012.10.005"
+kind = "theory"
+root = "Mir2013"
+status = "todo"
+
+[[paper]]
+id = "mir2018"
+family = 4
+order = 7
+authors = "Mir, Rotger, Rosselló"
+year = "2018"
+title = "Sound Colless-like Balance Indices for Multifurcating Trees"
+url = "https://doi.org/10.1371/journal.pone.0203401"
+kind = "theory"
+root = "Mir2018"
+status = "todo"
+
+[[paper]]
+id = "coronado2020"
+family = 4
+order = 8
+authors = "Coronado et al."
+year = "2020"
+title = "On the Minimum Value of the Colless Index and the Bifurcating Trees That Achieve It"
+url = "https://doi.org/10.1007/s00285-020-01488-9"
+kind = "theory"
+root = "Coronado2020"
+status = "todo"
+
+[[paper]]
+id = "fischer2021"
+family = 4
+order = 9
+authors = "Fischer"
+year = "2021"
+title = "Extremal Values of the Sackin Tree Balance Index"
+url = "https://doi.org/10.1007/s00026-021-00539-2"
+kind = "theory"
+root = "Fischer2021"
+status = "todo"
+
+[[paper]]
+id = "bartoszek2021"
+family = 4
+order = 10
+authors = "Bartoszek et al."
+year = "2021"
+title = "Squaring within the Colless index yields a better balance index"
+url = "https://doi.org/10.1016/j.mbs.2020.108503"
+kind = "theory"
+root = "Bartoszek2021"
+status = "todo"
+
+[[paper]]
+id = "fischer2023-balance"
+family = 4
+order = 11
+authors = "Fischer et al."
+year = "2023"
+title = "Tree Balance Indices: A Comprehensive Survey"
+url = "https://doi.org/10.1007/978-3-031-39800-1"
+kind = "theory"
+root = "Fischer2023Balance"
+status = "todo"
+
+[[paper]]
+id = "knuver2024"
+family = 4
+order = 12
+authors = "Knüver et al."
+year = "2024"
+title = "The weighted total cophenetic index: A novel balance index for phylogenetic networks"
+url = "https://doi.org/10.1016/j.dam.2024.07.037"
+kind = "theory"
+root = "Knuver2024"
+status = "todo"
+
+[[paper]]
+id = "kersting2025"
+family = 4
+order = 13
+authors = "Kersting, Wicke, Fischer"
+year = "2025"
+title = "Tree balance in phylogenetic models"
+url = "https://doi.org/10.1098/rstb.2023.0303"
+kind = "theory"
+root = "Kersting2025"
+status = "todo"
+
+[[paper]]
+id = "bauman2026-basis"
+family = 4
+order = 14
+authors = "Bauman, Rosenberg"
+year = "2026"
+title = "Basis statistics for phylogenetic tree shape: tree balance formulas beyond expectations"
+url = "https://arxiv.org/abs/2610.40894"
+kind = "theory"
+root = "Bauman2026Basis"
+status = "todo"
+
+[[paper]]
+id = "knuver2026"
+family = 4
+order = 15
+authors = "Knüver, Fischer"
+year = "2026"
+title = "Revealing the Building Blocks of Tree Balance: Fundamental Units of the Sackin and Colless Indices"
+url = "https://doi.org/10.1007/s00026-026-00860-8"
+kind = "theory"
+root = "Knuver2026"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 5. Induced subtrees and decks
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "czabarka2017"
+family = 5
+order = 1
+authors = "Czabarka, Székely, Wagner"
+year = "2017"
+title = "Inducibility in binary trees and crossings in random tanglegrams"
+url = "https://doi.org/10.1137/16m1060741"
+kind = "theory"
+root = "Czabarka2017"
+status = "todo"
+
+[[paper]]
+id = "vaniersel2018-leafreconstructibility"
+family = 5
+order = 2
+authors = "van Iersel, Moulton"
+year = "2018"
+title = "Leaf-Reconstructibility of Phylogenetic Networks"
+url = "https://doi.org/10.1137/17m1111930"
+kind = "theory"
+root = "Vaniersel2018Leafreconstructibility"
+status = "todo"
+
+[[paper]]
+id = "dossouolory2019-leafinduced"
+family = 5
+order = 3
+authors = "Dossou-Olory"
+year = "2019"
+title = "Leaf-induced subtrees of leaf-Fibonacci trees"
+url = "https://arxiv.org/abs/1811.06392"
+kind = "theory"
+root = "Dossouolory2019Leafinduced"
+status = "todo"
+
+[[paper]]
+id = "erdos2019-all"
+family = 5
+order = 4
+authors = "Erdős, van Iersel, Jones"
+year = "2019"
+title = "Not all phylogenetic networks are leaf-reconstructible"
+url = "https://doi.org/10.1007/s00285-019-01405-9"
+kind = "theory"
+root = "Erdos2019All"
+status = "todo"
+
+[[paper]]
+id = "dossouolory2019-inducibility"
+family = 5
+order = 5
+authors = "Dossou-Olory, Wagner"
+year = "2019"
+title = "On the Inducibility of Small Trees"
+url = "https://doi.org/10.23638/DMTCS-21-4-13"
+kind = "theory"
+root = "Dossouolory2019Inducibility"
+status = "todo"
+
+[[paper]]
+id = "vaniersel2019"
+family = 5
+order = 6
+authors = "Murakami et al."
+year = "2019"
+title = "Reconstructing Tree-Child Networks from Reticulate-Edge-Deleted Subnetworks"
+url = "https://doi.org/10.1007/s11538-019-00641-w"
+kind = "theory"
+root = "VanIersel2019"
+status = "todo"
+
+[[paper]]
+id = "dossouolory2022"
+family = 5
+order = 7
+authors = "Dossou-Olory, Boadi"
+year = "2022"
+title = "On isomorphism classes of leaf-induced subtrees in topological trees"
+url = "https://arxiv.org/abs/2206.14287"
+kind = "theory"
+root = "Dossouolory2022"
+status = "todo"
+
+[[paper]]
+id = "clifton2023"
+family = 5
+order = 8
+authors = "Clifton et al."
+year = "2023"
+title = "Universal rooted phylogenetic tree shapes and universal tanglegrams"
+url = "https://arxiv.org/abs/2308.06580"
+kind = "theory"
+root = "Clifton2023"
+status = "todo"
+
+[[paper]]
+id = "clifton2025"
+family = 5
+order = 9
+authors = "Clifton et al."
+year = "2025"
+title = "Decks of rooted binary trees"
+url = "https://doi.org/10.1016/j.ejc.2024.104076"
+kind = "theory"
+root = "Clifton2025"
+status = "todo"
+
+[[paper]]
+id = "leaf-induced-growth"
+family = 5
+order = 10
+authors = "The-Anh Vu-Le"
+year = "2026"
+title = "The exponential growth constant for leaf-induced shapes of a rooted binary tree"
+url = "https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/leaf-induced-growth/paper/subtree_growth.tex"
+kind = "theory"
+root = "LeafInducedGrowth"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 6. Network structure and enumeration
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "gusfield2004-fine"
+family = 6
+order = 1
+authors = "Gusfield, Eddhu, Langley"
+year = "2004"
+title = "The Fine Structure of Galls in Phylogenetic Networks"
+url = "https://doi.org/10.1287/ijoc.1040.0099"
+kind = "theory"
+root = "Gusfield2004Fine"
+status = "todo"
+
+[[paper]]
+id = "baroni2005"
+family = 6
+order = 2
+authors = "Baroni, Semple, Steel"
+year = "2005"
+title = "A Framework for Representing Reticulate Evolution"
+url = "https://doi.org/10.1007/s00026-004-0228-0"
+kind = "theory"
+root = "Baroni2005"
+status = "todo"
+
+[[paper]]
+id = "nakhleh2005-networks"
+family = 6
+order = 3
+authors = "Nakhleh, Wang"
+year = "2005"
+title = "Phylogenetic Networks: Properties and Relationship to Trees and Clusters"
+url = "https://doi.org/10.1007/11567752_6"
+kind = "theory"
+root = "Nakhleh2005Networks"
+status = "todo"
+
+[[paper]]
+id = "cecchetti2007"
+family = 6
+order = 4
+authors = "Cecchetti"
+year = "2007"
+title = "Orientability of Phylogenetic Network Graphs"
+url = "https://www.semanticscholar.org/paper/2089960c2bcb571d61afe531c7c2f1a53c40600e"
+kind = "theory"
+root = "Cecchetti2007"
+status = "todo"
+
+[[paper]]
+id = "arenas2008"
+family = 6
+order = 5
+authors = "Arenas, Valiente, Posada"
+year = "2008"
+title = "Characterization of Reticulate Networks Based on the Coalescent with Recombination"
+url = "https://doi.org/10.1093/molbev/msn219"
+kind = "theory"
+root = "Arenas2008"
+status = "todo"
+
+[[paper]]
+id = "cardona2008-tripartitions"
+family = 6
+order = 6
+authors = "Cardona, Rosselló, Valiente"
+year = "2008"
+title = "Tripartitions do not always discriminate phylogenetic networks"
+url = "https://doi.org/10.1016/j.mbs.2007.11.003"
+kind = "theory"
+root = "Cardona2008Tripartitions"
+status = "todo"
+
+[[paper]]
+id = "vaniersel2009-short"
+family = 6
+order = 7
+authors = "van Iersel, Kelk"
+year = "2009"
+title = "A short note on the tractability of constructing phylogenetic networks from clusters"
+url = "https://arxiv.org/abs/0912.4502"
+kind = "theory+algorithm"
+root = "Vaniersel2009Short"
+status = "todo"
+
+[[paper]]
+id = "willson2009"
+family = 6
+order = 8
+authors = "Willson"
+year = "2009"
+title = "Properties of Normal Phylogenetic Networks"
+url = "https://doi.org/10.1007/s11538-009-9449-z"
+kind = "theory"
+root = "Willson2009"
+status = "todo"
+
+[[paper]]
+id = "gambette2009"
+family = 6
+order = 9
+authors = "Gambette, Berry, Paul"
+year = "2009"
+title = "The Structure of Level-k Phylogenetic Networks"
+url = "https://doi.org/10.1007/978-3-642-02441-2_26"
+kind = "theory"
+root = "Gambette2009"
+status = "todo"
+
+[[paper]]
+id = "vaniersel2010"
+family = 6
+order = 10
+authors = "van Iersel, Semple, Steel"
+year = "2010"
+title = "Locating a tree in a phylogenetic network"
+url = "https://doi.org/10.1016/j.ipl.2010.07.027"
+kind = "theory"
+root = "Vaniersel2010"
+status = "todo"
+
+[[paper]]
+id = "gambette2012"
+family = 6
+order = 11
+authors = "Gambette, Huber"
+year = "2012"
+title = "On encodings of phylogenetic networks of bounded level"
+url = "https://doi.org/10.1007/s00285-011-0456-y"
+kind = "theory"
+root = "Gambette2012"
+status = "todo"
+
+[[paper]]
+id = "linz2013"
+family = 6
+order = 12
+authors = "Linz, St. John, Semple"
+year = "2013"
+title = "Counting Trees in a Phylogenetic Network Is \\#P-Complete"
+url = "https://doi.org/10.1137/12089394x"
+kind = "theory"
+root = "Linz2013"
+status = "todo"
+
+[[paper]]
+id = "cordue2014"
+family = 6
+order = 13
+authors = "Cordue, Linz, Semple"
+year = "2014"
+title = "Phylogenetic Networks that Display a Tree Twice"
+url = "https://doi.org/10.1007/s11538-014-0032-x"
+kind = "theory"
+root = "Cordue2014"
+status = "todo"
+
+[[paper]]
+id = "fakcharoenphol2015"
+family = 6
+order = 14
+authors = "Fakcharoenphol, Kumpijit, Putwattana"
+year = "2015"
+title = "A faster algorithm for the tree containment problem for binary nearly stable phylogenetic networks"
+url = "https://doi.org/10.1109/jcsse.2015.7219820"
+kind = "theory"
+root = "Fakcharoenphol2015"
+status = "todo"
+
+[[paper]]
+id = "mcdiarmid2015"
+family = 6
+order = 15
+authors = "McDiarmid, Semple, Welsh"
+year = "2015"
+title = "Counting Phylogenetic Networks"
+url = "https://doi.org/10.1007/s00026-015-0260-2"
+kind = "theory"
+root = "Mcdiarmid2015"
+status = "todo"
+
+[[paper]]
+id = "gambette2015"
+family = 6
+order = 16
+authors = "Gambette et al."
+year = "2015"
+title = "Locating a Tree in a Phylogenetic Network in Quadratic Time"
+url = "https://doi.org/10.1007/978-3-319-16706-0_12"
+kind = "theory"
+root = "Gambette2015"
+status = "todo"
+
+[[paper]]
+id = "semple2015"
+family = 6
+order = 17
+authors = "Semple"
+year = "2015"
+title = "Phylogenetic Networks with Every Embedded Phylogenetic Tree a Base Tree"
+url = "https://doi.org/10.1007/s11538-015-0132-2"
+kind = "theory"
+root = "Semple2015"
+status = "todo"
+
+[[paper]]
+id = "francis2015-networks"
+family = 6
+order = 18
+authors = "Francis, Steel"
+year = "2015"
+title = "Which Phylogenetic Networks are Merely Trees with Additional Arcs?"
+url = "https://doi.org/10.1093/sysbio/syv037"
+kind = "theory"
+root = "Francis2015Networks"
+status = "todo"
+
+[[paper]]
+id = "gambette2016"
+family = 6
+order = 19
+authors = "Gambette et al."
+year = "2016"
+title = "Do Branch Lengths Help to Locate a Tree in a Phylogenetic Network?"
+url = "https://doi.org/10.1007/s11538-016-0199-4"
+kind = "theory"
+root = "Gambette2016"
+status = "todo"
+
+[[paper]]
+id = "zhang2016"
+family = 6
+order = 20
+authors = "Zhang"
+year = "2016"
+title = "On Tree-Based Phylogenetic Networks"
+url = "https://doi.org/10.1089/cmb.2015.0228"
+kind = "theory"
+root = "Zhang2016"
+status = "todo"
+
+[[paper]]
+id = "gunawan2017"
+family = 6
+order = 21
+authors = "Gunawan, Dasgupta, Zhang"
+year = "2017"
+title = "A decomposition theorem and two algorithms for reticulation-visible networks"
+url = "https://doi.org/10.1016/j.ic.2016.11.001"
+kind = "theory+algorithm"
+root = "Gunawan2017"
+status = "todo"
+
+[[paper]]
+id = "francis2017"
+family = 6
+order = 22
+authors = "Francis, Huber, Moulton"
+year = "2017"
+title = "Tree-Based Unrooted Phylogenetic Networks"
+url = "https://doi.org/10.1007/s11538-017-0381-3"
+kind = "theory"
+root = "Francis2017"
+status = "todo"
+
+[[paper]]
+id = "fuchs2018"
+family = 6
+order = 23
+authors = "Fuchs, Gittenberger, Mansouri"
+year = "2018"
+title = "Counting phylogenetic networks with few reticulation vertices: tree-child and normal networks"
+url = "https://arxiv.org/abs/1803.11325"
+kind = "theory"
+root = "Fuchs2018"
+status = "todo"
+
+[[paper]]
+id = "gunawan2018"
+family = 6
+order = 24
+authors = "Gunawan, Lu, Zhang"
+year = "2018"
+title = "Fast Methods for Solving the Cluster Containment Problem for Phylogenetic Networks"
+url = "https://arxiv.org/abs/1801.04498"
+kind = "theory"
+root = "Gunawan2018"
+status = "todo"
+
+[[paper]]
+id = "huber2018-hierarchies"
+family = 6
+order = 25
+authors = "Huber, Moulton, Wu"
+year = "2018"
+title = "Hierarchies from Lowest Stable Ancestors in Nonbinary Phylogenetic Networks"
+url = "https://doi.org/10.1007/s00357-018-9279-5"
+kind = "theory"
+root = "Huber2018Hierarchies"
+status = "todo"
+
+[[paper]]
+id = "jetten2018"
+family = 6
+order = 26
+authors = "Jetten, van Iersel"
+year = "2018"
+title = "Nonbinary Tree-Based Phylogenetic Networks"
+url = "https://doi.org/10.1109/tcbb.2016.2615918"
+kind = "theory"
+root = "Jetten2018"
+status = "todo"
+
+[[paper]]
+id = "gambette2018"
+family = 6
+order = 27
+authors = "Gambette et al."
+year = "2018"
+title = "Solving the tree containment problem in linear time for nearly stable phylogenetic networks"
+url = "https://doi.org/10.1016/j.dam.2017.07.015"
+kind = "theory"
+root = "Gambette2018"
+status = "todo"
+
+[[paper]]
+id = "semple2018"
+family = 6
+order = 28
+authors = "Semple, Simpson"
+year = "2018"
+title = "When is a Phylogenetic Network Simply an Amalgamation of Two Trees?"
+url = "https://doi.org/10.1007/s11538-018-0463-x"
+kind = "theory"
+root = "Semple2018"
+status = "todo"
+
+[[paper]]
+id = "zhang2019-clusters"
+family = 6
+order = 29
+authors = "Zhang"
+year = "2019"
+title = "Clusters, Trees, and Phylogenetic Network Classes"
+url = "https://doi.org/10.1007/978-3-030-10837-3_12"
+kind = "theory"
+root = "Zhang2019Clusters"
+status = "todo"
+
+[[paper]]
+id = "gunawan2019"
+family = 6
+order = 30
+authors = "Gunawan, Yan, Zhang"
+year = "2019"
+title = "Compression of Phylogenetic Networks and Algorithm for the Tree Containment Problem."
+url = "https://doi.org/10.1089/cmb.2018.0220"
+kind = "theory+algorithm"
+root = "Gunawan2019"
+status = "todo"
+
+[[paper]]
+id = "docker2019"
+family = 6
+order = 31
+authors = "Döcker, Linz, Semple"
+year = "2019"
+title = "Displaying trees across two phylogenetic networks"
+url = "https://doi.org/10.1016/j.tcs.2019.09.003"
+kind = "theory"
+root = "Docker2019"
+status = "todo"
+
+[[paper]]
+id = "cardona2020"
+family = 6
+order = 32
+authors = "Cardona, Zhang"
+year = "2020"
+title = "Counting and enumerating tree-child networks and their subclasses"
+url = "https://doi.org/10.1016/j.jcss.2020.06.001"
+kind = "theory"
+root = "Cardona2020"
+status = "todo"
+
+[[paper]]
+id = "mansouri2020"
+family = 6
+order = 33
+authors = "Mansouri"
+year = "2020"
+title = "Counting general phylogenetic networks"
+url = "https://arxiv.org/abs/2005.14547"
+kind = "theory"
+root = "Mansouri2020"
+status = "todo"
+
+[[paper]]
+id = "bouvel2020"
+family = 6
+order = 34
+authors = "Bouvel, Gambette, Mansouri"
+year = "2020"
+title = "Counting phylogenetic networks of level 1 and 2"
+url = "https://doi.org/10.1007/s00285-020-01543-5"
+kind = "theory"
+root = "Bouvel2020"
+status = "todo"
+
+[[paper]]
+id = "berry2020"
+family = 6
+order = 35
+authors = "Berry, Scornavacca, Weller"
+year = "2020"
+title = "Scanning Phylogenetic Networks Is NP-hard"
+url = "https://doi.org/10.1007/978-3-030-38919-2_42"
+kind = "theory"
+root = "Berry2020"
+status = "todo"
+
+[[paper]]
+id = "hayamizu2021"
+family = 6
+order = 36
+authors = "Hayamizu"
+year = "2021"
+title = "A Structure Theorem for Rooted Binary Phylogenetic Networks and Its Implications for Tree-Based Networks"
+url = "https://doi.org/10.1137/19m1297403"
+kind = "theory"
+root = "Hayamizu2021"
+status = "todo"
+
+[[paper]]
+id = "vaniersel2021"
+family = 6
+order = 37
+authors = "van Iersel et al."
+year = "2021"
+title = "A unifying characterization of tree-based networks and orchard networks using cherry covers"
+url = "https://doi.org/10.1016/j.aam.2021.102222"
+kind = "theory"
+root = "Vaniersel2021"
+status = "todo"
+
+[[paper]]
+id = "caraceni2021"
+family = 6
+order = 38
+authors = "Caraceni, Fuchs, Yu"
+year = "2021"
+title = "Bijections for ranked tree-child networks"
+url = "https://doi.org/10.1016/j.disc.2022.112944"
+kind = "theory"
+root = "Caraceni2021"
+status = "todo"
+
+[[paper]]
+id = "pons2021-combinatorial"
+family = 6
+order = 39
+authors = "Pons, Batle"
+year = "2021"
+title = "Combinatorial characterization of a certain class of words and a conjectured connection with general subclasses of phylogenetic tree-child networks"
+url = "https://doi.org/10.1038/s41598-021-01166-w"
+kind = "theory"
+root = "Pons2021Combinatorial"
+status = "todo"
+
+[[paper]]
+id = "bai2021"
+family = 6
+order = 40
+authors = "Bai et al."
+year = "2021"
+title = "Defining phylogenetic networks using ancestral profiles"
+url = "https://doi.org/10.1016/j.mbs.2021.108537"
+kind = "theory"
+root = "Bai2021"
+status = "todo"
+
+[[paper]]
+id = "docker2021"
+family = 6
+order = 41
+authors = "Döcker, Linz, Semple"
+year = "2021"
+title = "Display Sets of Normal and Tree-Child Networks"
+url = "https://doi.org/10.37236/9128"
+kind = "theory"
+root = "Docker2021"
+status = "todo"
+
+[[paper]]
+id = "francis2021"
+family = 6
+order = 42
+authors = "Francis, Huson, Steel"
+year = "2021"
+title = "Normalising phylogenetic networks"
+url = "https://doi.org/10.1016/j.ympev.2021.107215"
+kind = "theory"
+root = "Francis2021"
+status = "todo"
+
+[[paper]]
+id = "fuchs2021"
+family = 6
+order = 43
+authors = "Fuchs, Yu, Zhang"
+year = "2021"
+title = "On the asymptotic growth of the number of tree-child networks"
+url = "https://doi.org/10.1016/j.ejc.2020.103278"
+kind = "theory"
+root = "Fuchs2021"
+status = "todo"
+
+[[paper]]
+id = "pons2021-exact"
+family = 6
+order = 44
+authors = "Pons, Batle"
+year = "2021"
+title = "On The Exact Counting of Tree-Child Networks"
+url = "https://doi.org/10.21203/rs.3.rs-605996/v1"
+kind = "theory"
+root = "Pons2021Exact"
+status = "todo"
+
+[[paper]]
+id = "stufler2022"
+family = 6
+order = 45
+authors = "Stufler"
+year = "2022"
+title = "A branching process approach to level‐k phylogenetic networks"
+url = "https://doi.org/10.1002/rsa.21065"
+kind = "theory"
+root = "Stufler2022"
+status = "todo"
+
+[[paper]]
+id = "kong2022"
+family = 6
+order = 46
+authors = "Kong et al."
+year = "2022"
+title = "Classes of explicit phylogenetic networks and their biological and mathematical significance"
+url = "https://doi.org/10.1007/s00285-022-01746-y"
+kind = "theory"
+root = "Kong2022"
+status = "todo"
+
+[[paper]]
+id = "bienvenu2022"
+family = 6
+order = 47
+authors = "Bienvenu, Lambert, Steel"
+year = "2022"
+title = "Combinatorial and stochastic properties of ranked tree‐child networks"
+url = "https://doi.org/10.1002/rsa.21048"
+kind = "theory"
+root = "Bienvenu2022"
+status = "todo"
+
+[[paper]]
+id = "shi2022"
+family = 6
+order = 48
+authors = "Shi et al."
+year = "2022"
+title = "Improved Fixed-Parameter Algorithm for the Tree Containment Problem on Unrooted Phylogenetic Network."
+url = "https://doi.org/10.1109/tcbb.2021.3111660"
+kind = "theory+algorithm"
+root = "Shi2022"
+status = "todo"
+
+[[paper]]
+id = "linz2022"
+family = 6
+order = 49
+authors = "Linz, Semple"
+year = "2022"
+title = "Non-essential arcs in phylogenetic networks"
+url = "https://doi.org/10.1016/j.jcss.2022.02.005"
+kind = "theory"
+root = "Linz2022"
+status = "todo"
+
+[[paper]]
+id = "vaniersel2022"
+family = 6
+order = 50
+authors = "van Iersel et al."
+year = "2022"
+title = "Orchard Networks are Trees with Additional Horizontal Arcs"
+url = "https://doi.org/10.1007/s11538-022-01037-z"
+kind = "theory"
+root = "Vaniersel2022"
+status = "todo"
+
+[[paper]]
+id = "hellmuth2023"
+family = 6
+order = 51
+authors = "Hellmuth, Schaller, Stadler"
+year = "2023"
+title = "Clustering systems of phylogenetic networks"
+url = "https://doi.org/10.1007/s12064-023-00398-w"
+kind = "theory"
+root = "Hellmuth2023"
+status = "todo"
+
+[[paper]]
+id = "huber2023-orienting"
+family = 6
+order = 52
+authors = "Huber et al."
+year = "2023"
+title = "Orienting Undirected Phylogenetic Networks"
+url = "https://doi.org/10.2139/ssrn.4345059"
+kind = "theory"
+root = "Huber2023Orienting"
+status = "todo"
+
+[[paper]]
+id = "moulton2023"
+family = 6
+order = 53
+authors = "Moulton, Wu"
+year = "2023"
+title = "Planar Rooted Phylogenetic Networks"
+url = "https://doi.org/10.1109/tcbb.2022.3185670"
+kind = "theory"
+root = "Moulton2023"
+status = "todo"
+
+[[paper]]
+id = "markin2024"
+family = 6
+order = 54
+authors = "Markin, Vijendran, Eulenstein"
+year = "2024"
+title = "Bounds on the Treewidth of Level-k Rooted Phylogenetic Networks"
+url = "https://arxiv.org/abs/2411.13380"
+kind = "theory"
+root = "Markin2024"
+status = "todo"
+
+[[paper]]
+id = "chang2024"
+family = 6
+order = 55
+authors = "Chang, Fuchs"
+year = "2024"
+title = "Counting Phylogenetic Networks with Few Reticulation Vertices: Galled and Reticulation-Visible Networks"
+url = "https://doi.org/10.1007/s11538-024-01309-w"
+kind = "theory"
+root = "Chang2024"
+status = "todo"
+
+[[paper]]
+id = "docker2024-hypercubes"
+family = 6
+order = 56
+authors = "Döcker, Linz, Semple"
+year = "2024"
+title = "Hypercubes and Hamilton cycles of display sets of rooted phylogenetic networks"
+url = "https://doi.org/10.1016/j.aam.2023.102595"
+kind = "theory"
+root = "Docker2024Hypercubes"
+status = "todo"
+
+[[paper]]
+id = "fuchs2024"
+family = 6
+order = 57
+authors = "Fuchs, Liu, Yu"
+year = "2024"
+title = "Limit theorems for patterns in ranked tree‐child networks"
+url = "https://doi.org/10.1002/rsa.21177"
+kind = "theory"
+root = "Fuchs2024"
+status = "todo"
+
+[[paper]]
+id = "docker2024-existence"
+family = 6
+order = 58
+authors = "Döcker, Linz"
+year = "2024"
+title = "On the existence of funneled orientations for classes of rooted phylogenetic networks"
+url = "https://arxiv.org/abs/2401.05611"
+kind = "theory"
+root = "Docker2024Existence"
+status = "todo"
+
+[[paper]]
+id = "lafond2024"
+family = 6
+order = 59
+authors = "Lafond, Moulton"
+year = "2024"
+title = "Path Partitions of Phylogenetic Networks"
+url = "https://arxiv.org/abs/2408.06489"
+kind = "theory"
+root = "Lafond2024"
+status = "todo"
+
+[[paper]]
+id = "francis2024"
+family = 6
+order = 60
+authors = "Francis, Marchei, Steel"
+year = "2024"
+title = "Phylogenetic network classes through the lens of expanding covers"
+url = "https://doi.org/10.1007/s00285-024-02075-y"
+kind = "theory"
+root = "Francis2024"
+status = "todo"
+
+[[paper]]
+id = "wu2025"
+family = 6
+order = 61
+authors = "Wu, Zhang"
+year = "2025"
+title = "Bounding the number of reticulation events for displaying multiple trees in a phylogenetic network"
+url = "https://doi.org/10.1016/j.jcss.2025.103657"
+kind = "theory"
+root = "Wu2025"
+status = "todo"
+
+[[paper]]
+id = "holtgrefe2025-multirootable"
+family = 6
+order = 62
+authors = "Holtgrefe et al."
+year = "2026"
+title = "Characterizing Semi-directed Phylogenetic Networks and Their Multi-rootable Variants"
+url = "https://doi.org/10.1007/s12064-025-00453-8"
+kind = "theory"
+root = "Holtgrefe2025Multirootable"
+status = "todo"
+
+[[paper]]
+id = "francis2025"
+family = 6
+order = 63
+authors = "Francis, Hendriksen"
+year = "2025"
+title = "Counting Spinal Phylogenetic Networks"
+url = "https://doi.org/10.1007/s11538-026-01624-4"
+kind = "theory"
+root = "Francis2025"
+status = "todo"
+
+[[paper]]
+id = "pons2025"
+family = 6
+order = 64
+authors = "Pons et al."
+year = "2025"
+title = "Fence Decompositions and Cherry Covers in Non-Binary Phylogenetic Networks"
+url = "https://doi.org/10.1109/tcbbio.2025.3587086"
+kind = "theory"
+root = "Pons2025"
+status = "todo"
+
+[[paper]]
+id = "marchand2025"
+family = 6
+order = 65
+authors = "Marchand et al."
+year = "2025"
+title = "On the Comparison of LGT networks and Tree-based Networks"
+url = "https://doi.org/10.1101/2025.11.20.689557"
+kind = "theory"
+root = "Marchand2025"
+status = "todo"
+
+[[paper]]
+id = "lindeberg2025"
+family = 6
+order = 66
+authors = "Lindeberg, Hellmuth"
+year = "2025"
+title = "Simplifying and Characterizing DAGs and Phylogenetic Networks via Least Common Ancestor Constraints"
+url = "https://doi.org/10.1007/s11538-025-01419-z"
+kind = "method"
+root = "Lindeberg2025"
+status = "todo"
+
+[[paper]]
+id = "vaniersel2026-class"
+family = 6
+order = 67
+authors = "van Iersel et al."
+year = "2026"
+title = "A Class of Unrooted Phylogenetic Networks Inspired by the Properties of Rooted Tree-Child Networks"
+url = "https://arxiv.org/abs/2603.07000"
+kind = "theory"
+root = "Vaniersel2026Class"
+status = "todo"
+
+[[paper]]
+id = "semple2026"
+family = 6
+order = 68
+authors = "Semple, Wicke"
+year = "2026"
+title = "A Sharp Lower Bound for the Number of Phylogenetic Trees Displayed by a Tree-Child Network"
+url = "https://doi.org/10.1007/s00026-026-00825-x"
+kind = "theory"
+root = "Semple2026"
+status = "todo"
+
+[[paper]]
+id = "ugurlu2026"
+family = 6
+order = 69
+authors = "Uğurlu, Zhang"
+year = "2026"
+title = "Algorithms for Soft Tree Containment on Tree-Child Networks"
+url = "https://arxiv.org/abs/2611.11236"
+kind = "theory+algorithm"
+root = "Ugurlu2026"
+status = "todo"
+
+[[paper]]
+id = "yu2026-asymptotic"
+family = 6
+order = 70
+authors = "Yu, Zhang"
+year = "2026"
+title = "Asymptotic Counting of Binary Phylogenetic Networks"
+url = "https://arxiv.org/abs/2605.23126"
+kind = "theory"
+root = "Yu2026Asymptotic"
+status = "todo"
+
+[[paper]]
+id = "yu2026-exact"
+family = 6
+order = 71
+authors = "Yu et al."
+year = "2026"
+title = "Exact and Asymptotic Counts of Binary Phylogenetic Networks with a Few Reticulation Events"
+url = "https://doi.org/10.1177/15578666251400786"
+kind = "theory"
+root = "Yu2026Exact"
+status = "todo"
+
+[[paper]]
+id = "kollmann2026"
+family = 6
+order = 72
+authors = "Kollmann, Murakami, Suzuki"
+year = "2026"
+title = "How many cherry-picking sequences are needed to reduce all subtrees of a phylogenetic tree?"
+url = "https://arxiv.org/abs/2608.19916"
+kind = "theory"
+root = "Kollmann2026"
+status = "todo"
+
+[[paper]]
+id = "murakami2026"
+family = 6
+order = 73
+authors = "Murakami, Semple"
+year = "2026"
+title = "Note on the Maximum Number of Trees Displayed by a Tree-Child Network"
+url = "https://arxiv.org/abs/2606.14464"
+kind = "theory"
+root = "Murakami2026"
+status = "todo"
+
+[[paper]]
+id = "urata2026"
+family = 6
+order = 74
+authors = "Urata et al."
+year = "2026"
+title = "Orientability of undirected phylogenetic networks to a desired class: practical algorithms and application to tree-child orientation"
+url = "https://doi.org/10.1186/s13015-025-00282-w"
+kind = "method"
+root = "Urata2026"
+status = "todo"
+
+[[paper]]
+id = "docker2026"
+family = 6
+order = 75
+authors = "Döcker, Linz"
+year = "2026"
+title = "Orientations without transitive arcs for cubic graphs and phylogenetic networks"
+url = "https://arxiv.org/abs/2608.28654"
+kind = "theory"
+root = "Docker2026"
+status = "todo"
+
+[[paper]]
+id = "phylozoo"
+family = 6
+order = 76
+short = "PhyloZoo"
+authors = "Holtgrefe"
+year = "2026"
+title = "PhyloZoo: a unified framework for phylogenetic network analysis in Python"
+url = "https://doi.org/10.1093/bioinformatics/btag748"
+kind = "method"
+root = "Phylozoo"
+status = "todo"
+
+[[paper]]
+id = "suzuki2026"
+family = 6
+order = 77
+authors = "Suzuki"
+year = "2026"
+title = "Recognizing Level-k-Based Phylogenetic Networks is NP-Complete"
+url = "https://doi.org/10.1007/s11538-026-01789-y"
+kind = "theory"
+root = "Suzuki2026"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 7. Phylogenetic diversity
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "faith1992"
+family = 7
+order = 1
+authors = "Faith"
+year = "1992"
+title = "Conservation Evaluation and Phylogenetic Diversity"
+url = "https://doi.org/10.1016/0006-3207(92)91201-3"
+kind = "theory"
+root = "Faith1992"
+status = "todo"
+
+[[paper]]
+id = "steel2005"
+family = 7
+order = 2
+authors = "Steel"
+year = "2005"
+title = "Phylogenetic diversity and the greedy algorithm."
+url = "https://doi.org/10.1080/10635150590947023"
+kind = "theory"
+root = "Steel2005"
+status = "todo"
+
+[[paper]]
+id = "wicke2018"
+family = 7
+order = 3
+authors = "Wicke, Fischer"
+year = "2018"
+title = "Phylogenetic diversity and biodiversity indices on phylogenetic networks"
+url = "https://doi.org/10.1016/j.mbs.2018.02.005"
+kind = "theory"
+root = "Wicke2018"
+status = "todo"
+
+[[paper]]
+id = "coronado2024"
+family = 7
+order = 4
+authors = "Coronado, Riera, Rosselló"
+year = "2024"
+title = "An interchange property for the rooted phylogenetic subnet diversity on phylogenetic networks"
+url = "https://doi.org/10.1007/s00285-024-02142-4"
+kind = "theory"
+root = "Coronado2024"
+status = "todo"
+
+[[paper]]
+id = "moulton2024"
+family = 7
+order = 5
+authors = "Moulton, Spillner, Wicke"
+year = "2024"
+title = "Phylogenetic Diversity Indices from an Affine and Projective Viewpoint"
+url = "https://doi.org/10.1007/s11538-024-01332-x"
+kind = "theory"
+root = "Moulton2024"
 status = "todo"
