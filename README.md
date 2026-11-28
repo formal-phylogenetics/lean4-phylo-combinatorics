@@ -30,14 +30,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 37 | 0 | 0 | 2 | 35 |
+| [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 36 | 0 | 0 | 2 | 34 |
 | [2. Perfect phylogeny and character compatibility](#2-perfect-phylogeny-and-character-compatibility) | 41 | 1 | 0 | 0 | 40 |
-| [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 34 | 0 | 0 | 0 | 34 |
+| [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 32 | 0 | 0 | 0 | 32 |
 | [4. Tree shape and balance](#4-tree-shape-and-balance) | 15 | 0 | 0 | 0 | 15 |
-| [5. Induced subtrees and decks](#5-induced-subtrees-and-decks) | 10 | 0 | 0 | 0 | 10 |
+| [5. Induced subtrees and decks](#5-induced-subtrees-and-decks) | 9 | 0 | 0 | 0 | 9 |
 | [6. Network structure and enumeration](#6-network-structure-and-enumeration) | 77 | 0 | 0 | 0 | 77 |
 | [7. Phylogenetic diversity](#7-phylogenetic-diversity) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **219** | **1** | **0** | **2** | **216** |
+| **All** | **215** | **1** | **0** | **2** | **212** |
 
 <!-- END catalog:summary -->
 
@@ -89,7 +89,6 @@ results go to the root library.
 - [ ] Farah et al. (2021), [Species Tree Estimation from Gene Trees by Minimizing Deep Coalescence and Maximizing Quartet Consistency: A Comparative Study and the Presence of Pseudo Species Tree Terraces](https://doi.org/10.1093/sysbio/syab026)
 - [ ] Habib et al. (2024), [Terraces in species tree inference from gene trees](https://doi.org/10.1186/s12862-024-02309-z)
 - [ ] Fischer, Pott (2025), [Perfect Taxon Sampling and Fixing Taxon Traceability: Introducing a Class of Phylogenetically Decisive Collections of Taxon Sets](https://doi.org/10.1007/s11538-025-01457-7)
-- [ ] random-notes contributors (2026), [The last covered triple determines phylogenetic decisiveness](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/decisive-locus-threshold/paper.tex)
 
 ### 2. Perfect phylogeny and character compatibility
 
@@ -167,8 +166,6 @@ results go to the root library.
 - [ ] Chatziafratis, Makarychev (2022), [Triplet Reconstruction and all other Phylogenetic CSPs are Approximation Resistant](https://arxiv.org/abs/2212.12765)
 - [ ] Arasti, Mirarab (2024), [Median quartet tree search algorithms using optimal subtree prune and regraft](https://doi.org/10.1186/s13015-024-00257-3)
 - [ ] Lin (2026), [A logarithm-free subexponential algorithm for minimum quartet inconsistency](https://arxiv.org/abs/2611.01569)
-- [ ] random-notes contributors (2026), [How close can two reference taxa be in a compatible quartet supertree?](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/birooted-quartets/paper/birooted_quartets.tex)
-- [ ] random-notes contributors (2026), [Quartet consistency above the random-tree baseline](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/quartet-above-average/paper.tex)
 - [ ] Arvanitakis et al. (2026), [Strong Refutation of Ordering, Phylogenetic, and Ordinary CSPs, and New Satisfiability and Refutation Thresholds for Triplet and Quartet Reconstruction](https://arxiv.org/abs/2607.13817)
 - [ ] Lin (2026), [Strong Testability of Full Quartet Consistency with Polynomial Query Bounds](https://arxiv.org/abs/2608.00987)
 
@@ -201,7 +198,6 @@ results go to the root library.
 - [ ] Dossou-Olory, Boadi (2022), [On isomorphism classes of leaf-induced subtrees in topological trees](https://arxiv.org/abs/2206.14287)
 - [ ] Clifton et al. (2023), [Universal rooted phylogenetic tree shapes and universal tanglegrams](https://arxiv.org/abs/2308.06580)
 - [ ] Clifton et al. (2025), [Decks of rooted binary trees](https://doi.org/10.1016/j.ejc.2024.104076)
-- [ ] The-Anh Vu-Le (2026), [The exponential growth constant for leaf-induced shapes of a rooted binary tree](https://github.com/vltanh/random-notes/blob/a73a2fb931a0634acb83ce236fa458dcaf59d50f/leaf-induced-growth/paper/subtree_growth.tex)
 
 ### 6. Network structure and enumeration
 
