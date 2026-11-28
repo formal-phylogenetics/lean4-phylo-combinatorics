@@ -33,6 +33,8 @@
 #               before the paper's inventory; its Phase 1 completes the list here
 #   covered_by  what is already formalized, and where
 #   note        anything else
+#   landmark    true for a landmark of the field, on the maintainer's catalogue's shorter route
+#               through it
 
 [[family]]
 id = 1
@@ -79,6 +81,7 @@ url = "https://homepages.inf.ed.ac.uk/opb/homepagefiles/phylogeny-scans/manuscri
 kind = "theory"
 root = "Buneman1971"
 status = "partial"
+landmark = true
 covered_by = [
   { repo = "lean4-phylogenetics", what = "the four-point theorem, by another proof than Buneman's, and the recovery of a tree and its weights from its metric (Phylogenetics/Tree/FourPoint.lean, Phylogenetics/Tree/Metric.lean)" },
 ]
@@ -94,6 +97,7 @@ url = "https://doi.org/10.1007/BF02293654"
 kind = "theory+algorithm"
 root = "Sattath1977"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "aho1981"
@@ -107,6 +111,7 @@ url = "https://doi.org/10.1137/0210030"
 kind = "theory+algorithm"
 root = "Aho1981"
 status = "todo"
+landmark = true
 note = "A foundation of the collection: its reusable results go to lean4-phylogenetics, and the paper's repository formalizes the rest (docs/CONVENTIONS.md, Section 4)"
 
 [[paper]]
@@ -120,6 +125,7 @@ url = "https://doi.org/10.1016/0001-8708(92)90061-O"
 kind = "theory"
 root = "Bandelt1992"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "steel1992"
@@ -132,6 +138,7 @@ url = "https://doi.org/10.1007/BF02618470"
 kind = "theory"
 root = "Steel1992"
 status = "partial"
+landmark = true
 covered_by = [
   { repo = "lean4-phylogenetics", what = "a tree is determined by its quartets, and every internal edge is distinguished by a quartet (Proposition 6), for trees that need not be binary (Phylogenetics/Hierarchy/Quartets.lean)" },
 ]
@@ -268,6 +275,7 @@ url = "https://doi.org/10.1016/j.aml.2009.08.009"
 kind = "theory"
 root = "Steel2010"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "sanderson2010"
@@ -304,6 +312,7 @@ url = "https://doi.org/10.1126/science.1206357"
 kind = "theory+algorithm"
 root = "Sanderson2011"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "kleinman2012"
@@ -560,6 +569,7 @@ url = "https://doi.org/10.1007/3-540-55719-9_80"
 kind = "theory"
 root = "Bodlaender1992"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "agarwala1994"
@@ -572,6 +582,7 @@ url = "https://doi.org/10.1137/S0097539793244587"
 kind = "theory+algorithm"
 root = "Agarwala1994"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "kannan1994"
@@ -1427,6 +1438,7 @@ url = "https://doi.org/10.1093/sysbio/21.2.225"
 kind = "method"
 root = "Sackin1972"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "colless1982"
@@ -1439,6 +1451,7 @@ url = "https://doi.org/10.2307/2413420"
 kind = "method"
 root = "Colless1982"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "shao1990"
@@ -1451,6 +1464,7 @@ url = "https://doi.org/10.2307/2992186"
 kind = "theory"
 root = "Shao1990"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "fill2005"
@@ -1915,6 +1929,7 @@ url = "https://doi.org/10.1093/sysbio/syv037"
 kind = "theory"
 root = "Francis2015Networks"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "gambette2016"
@@ -2640,6 +2655,7 @@ url = "https://doi.org/10.1016/0006-3207(92)91201-3"
 kind = "theory"
 root = "Faith1992"
 status = "todo"
+landmark = true
 
 [[paper]]
 id = "steel2005"
