@@ -229,15 +229,15 @@ root = "Pachter2004Reconstructing"
 status = "todo"
 
 [[paper]]
-id = "yingjun2005"
+id = "he2005"
 family = 1
 order = 13
-authors = "Ying-Jun et al."
+authors = "He et al."
 year = "2005"
 title = "INFERRING PHYLOGENETIC RELATIONSHIPS AVOIDING FORBIDDEN ROOTED TRIPLETS"
 url = "https://doi.org/10.1142/9781860947322_0034"
 kind = "theory+algorithm"
-root = "Yingjun2005"
+root = "He2005"
 status = "todo"
 
 [[paper]]
@@ -705,15 +705,15 @@ root = "Vijayasatya2005"
 status = "todo"
 
 [[paper]]
-id = "gad2005"
+id = "kimmel2005"
 family = 2
 order = 16
-authors = "Gad, Ron"
+authors = "Kimmel, Shamir"
 year = "2005"
 title = "THE INCOMPLETE PERFECT PHYLOGENY HAPLOTYPE PROBLEM"
 url = "https://doi.org/10.1142/s0219720005001090"
 kind = "theory"
-root = "Gad2005"
+root = "Kimmel2005"
 status = "todo"
 
 [[paper]]
@@ -854,7 +854,7 @@ status = "todo"
 id = "elkebir2016"
 family = 2
 order = 28
-authors = "El-kebir et al."
+authors = "El-Kebir et al."
 year = "2016"
 title = "Multi-State Perfect Phylogeny Mixture Deconvolution and Applications to Cancer Sequencing"
 url = "https://arxiv.org/abs/1604.02605"
