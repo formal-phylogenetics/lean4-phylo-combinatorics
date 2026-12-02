@@ -30,14 +30,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 36 | 0 | 0 | 2 | 34 |
-| [2. Perfect phylogeny and character compatibility](#2-perfect-phylogeny-and-character-compatibility) | 41 | 1 | 0 | 0 | 40 |
-| [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 32 | 0 | 0 | 0 | 32 |
+| [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 38 | 0 | 0 | 2 | 36 |
+| [2. Perfect phylogeny and character compatibility](#2-perfect-phylogeny-and-character-compatibility) | 42 | 1 | 0 | 0 | 41 |
+| [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 33 | 0 | 0 | 0 | 33 |
 | [4. Tree shape and balance](#4-tree-shape-and-balance) | 15 | 0 | 0 | 0 | 15 |
 | [5. Induced subtrees and decks](#5-induced-subtrees-and-decks) | 9 | 0 | 0 | 0 | 9 |
 | [6. Network structure and enumeration](#6-network-structure-and-enumeration) | 77 | 0 | 0 | 0 | 77 |
 | [7. Phylogenetic diversity](#7-phylogenetic-diversity) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **215** | **1** | **0** | **2** | **212** |
+| **All** | **219** | **1** | **0** | **2** | **216** |
 
 <!-- END catalog:summary -->
 
@@ -63,7 +63,9 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Warnow (1994), [Tree Compatibility and Inferring Evolutionary History](https://doi.org/10.1006/jagm.1994.1018)
 - [ ] Leclerc (1995), [Minimum spanning trees for tree metrics: abridgements and adjustments](https://doi.org/10.1007/bf03040856)
 - [ ] Ng, Wormald (1996), [Reconstruction of rooted trees from subtrees](https://doi.org/10.1016/0166-218x(95)00074-2)
+- [ ] Phillips, Warnow (1996), [The asymmetric median tree — A new model for building consensus trees](https://doi.org/10.1016/s0166-218x(96)00071-6)
 - [ ] Henzinger, King, Warnow (1999), [Constructing a Tree from Homeomorphic Subtrees, with Applications to Computational Evolutionary Biology](https://doi.org/10.1007/PL00009268)
+- [ ] Warnow (1999), [Some combinatorial optimization problems in phylogenetics](https://experts.illinois.edu/en/publications/some-combinatorial-optimization-problems-in-phylogenetics)
 - [ ] Yang (2000), [Complexity of the simplest phylogenetic estimation problem](https://doi.org/10.1098/rspb.2000.0974)
 - [ ] King, Zhang, Zhou (2003), [On the complexity of distance-based evolutionary tree reconstruction](https://www.semanticscholar.org/paper/0ad2bf9b582b43dc15f589cbff690c9805bd8cb8)
 - [ ] Pachter, Speyer (2004), [Reconstructing Trees from Subtree Weights](https://doi.org/10.1016/S0893-9659(04)90095-X)
@@ -98,6 +100,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Gusfield (1991), [Efficient Algorithms for Inferring Evolutionary Trees](https://doi.org/10.1002/net.3230210104)
 - [ ] Kannan, Warnow (1992), [Triangulating 3-Colored Graphs](https://doi.org/10.1137/0405019)
 - [ ] ★ Bodlaender, Fellows, Warnow (1992), [Two Strikes Against Perfect Phylogeny](https://doi.org/10.1007/3-540-55719-9_80)
+- [ ] Warnow (1993), [Constructing phylogenetic trees efficiently using compatibility criteria](https://doi.org/10.1080/0028825x.1993.10419501)
 - [ ] ★ Agarwala, Fernández-Baca (1994), [A Polynomial-Time Algorithm for the Perfect Phylogeny Problem When the Number of Character States Is Fixed](https://doi.org/10.1137/S0097539793244587)
 - [ ] Kannan, Warnow (1994), [Inferring Evolutionary History from DNA Sequences](https://doi.org/10.1137/S0097539791222171)
 - [ ] McMorris, Warnow, Wimer (1994), [Triangulating Vertex-Colored Graphs](https://doi.org/10.1137/S0895480192229273)
@@ -138,6 +141,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 3. Quartet amalgamation and optimization
 
+- [ ] Erdős et al. (1997), [Local quartet splits of a binary tree infer all quartet splits via one dyadic inference rule](http://www.cai.sk/ojs/index.php/cai/article/view/669)
 - [ ] Ben-Dor et al. (1998), [Constructing Phylogenies from Quartets: Elucidation of Eutherian Superordinal Relationships](https://doi.org/10.1089/cmb.1998.5.377)
 - [ ] Ng, Steel, Wormald (2000), [The difficulty of constructing a leaf-labelled tree including or avoiding given subtrees](https://doi.org/10.1016/s0166-218x(99)00160-2)
 - [ ] Jiang, Kearney, Li (2001), [A polynomial time approximation scheme for inferring evolutionary trees from quartet topologies and its application](https://doi.org/10.1137/s0097539799361683)

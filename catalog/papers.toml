@@ -18,7 +18,10 @@
 #   order       its place in the family, by year
 #   short       the method's name, when it has one
 #   kind        "theory" (a characterization, complexity or approximation theorem),
-#               "theory+algorithm", or "method"
+#               "theory+algorithm", "theory+method", "method", "evaluation" (a study of methods on
+#               data, with definitions or claims worth formalizing), "method+evaluation",
+#               "theory+evaluation", or "survey" (a synthesis of a field or a problem: its results,
+#               methods and open questions)
 #   root        the Lean package, the root of its code and, by default, the paper's name: the
 #               method's name, otherwise first author and year (lean4-phylogenetics'
 #               docs/CONVENTIONS.md, Section 2)
@@ -181,9 +184,21 @@ root = "Ng1996"
 status = "todo"
 
 [[paper]]
-id = "henzinger1999"
+id = "phillips1996"
 family = 1
 order = 9
+authors = "Phillips, Warnow"
+year = "1996"
+title = "The asymmetric median tree — A new model for building consensus trees"
+url = "https://doi.org/10.1016/s0166-218x(96)00071-6"
+kind = "theory+algorithm"
+root = "Phillips1996"
+status = "todo"
+
+[[paper]]
+id = "henzinger1999"
+family = 1
+order = 10
 authors = "Henzinger, King, Warnow"
 year = "1999"
 title = "Constructing a Tree from Homeomorphic Subtrees, with Applications to Computational Evolutionary Biology"
@@ -193,9 +208,21 @@ root = "Henzinger1999"
 status = "todo"
 
 [[paper]]
+id = "warnow1999"
+family = 1
+order = 11
+authors = "Warnow"
+year = "1999"
+title = "Some combinatorial optimization problems in phylogenetics"
+url = "https://experts.illinois.edu/en/publications/some-combinatorial-optimization-problems-in-phylogenetics"
+kind = "survey"
+root = "Warnow1999"
+status = "todo"
+
+[[paper]]
 id = "yang2000"
 family = 1
-order = 10
+order = 12
 authors = "Yang"
 year = "2000"
 title = "Complexity of the simplest phylogenetic estimation problem"
@@ -207,7 +234,7 @@ status = "todo"
 [[paper]]
 id = "king2003"
 family = 1
-order = 11
+order = 13
 authors = "King, Zhang, Zhou"
 year = "2003"
 title = "On the complexity of distance-based evolutionary tree reconstruction"
@@ -219,7 +246,7 @@ status = "todo"
 [[paper]]
 id = "pachter2004-reconstructing"
 family = 1
-order = 12
+order = 14
 authors = "Pachter, Speyer"
 year = "2004"
 title = "Reconstructing Trees from Subtree Weights"
@@ -231,7 +258,7 @@ status = "todo"
 [[paper]]
 id = "he2005"
 family = 1
-order = 13
+order = 15
 authors = "He et al."
 year = "2005"
 title = "INFERRING PHYLOGENETIC RELATIONSHIPS AVOIDING FORBIDDEN ROOTED TRIPLETS"
@@ -243,7 +270,7 @@ status = "todo"
 [[paper]]
 id = "bryant2006"
 family = 1
-order = 14
+order = 16
 authors = "Bryant, Lagergren"
 year = "2006"
 title = "Compatibility of unrooted phylogenetic trees is FPT"
@@ -255,7 +282,7 @@ status = "todo"
 [[paper]]
 id = "steel2007-challenges"
 family = 1
-order = 15
+order = 17
 authors = "Steel"
 year = "2018"
 title = "Phylogenetics: Challenges and Conjectures"
@@ -267,7 +294,7 @@ status = "todo"
 [[paper]]
 id = "steel2010"
 family = 1
-order = 16
+order = 18
 authors = "Steel, Sanderson"
 year = "2010"
 title = "Characterizing phylogenetically decisive taxon coverage"
@@ -280,7 +307,7 @@ starred = true
 [[paper]]
 id = "sanderson2010"
 family = 1
-order = 17
+order = 19
 authors = "Sanderson, McMahon, Steel"
 year = "2010"
 title = "Phylogenomics with incomplete taxon coverage: the limits to inference"
@@ -292,7 +319,7 @@ status = "todo"
 [[paper]]
 id = "guillemot2011"
 family = 1
-order = 18
+order = 20
 authors = "Guillemot, Jansson, Sung"
 year = "2011"
 title = "Computing a Smallest Multilabeled Phylogenetic Tree from Rooted Triplets"
@@ -304,7 +331,7 @@ status = "todo"
 [[paper]]
 id = "sanderson2011"
 family = 1
-order = 19
+order = 21
 authors = "Sanderson, McMahon, Steel"
 year = "2011"
 title = "Terraces in Phylogenetic Tree Space"
@@ -317,7 +344,7 @@ starred = true
 [[paper]]
 id = "kleinman2012"
 family = 1
-order = 20
+order = 22
 authors = "Kleinman"
 year = "2012"
 title = "Combinatorial Phylogenetics of Reconstruction Algorithms"
@@ -329,7 +356,7 @@ status = "todo"
 [[paper]]
 id = "tazehkand2012"
 family = 1
-order = 21
+order = 23
 authors = "Tazehkand, Hashemi, Poormohammadi"
 year = "2012"
 title = "New Heuristics on Rooted Triplet Consistency"
@@ -341,7 +368,7 @@ status = "todo"
 [[paper]]
 id = "jansson2012-complexity"
 family = 1
-order = 22
+order = 24
 authors = "Jansson, Lemence, Lingas"
 year = "2012"
 title = "The Complexity of Inferring a Minimally Resolved Phylogenetic Supertree"
@@ -353,7 +380,7 @@ status = "todo"
 [[paper]]
 id = "dress2012"
 family = 1
-order = 23
+order = 25
 authors = "Dress, Huber, Steel"
 year = "2012"
 title = "‘Lassoing’ a phylogenetic tree I: basic properties, shellings, and covers"
@@ -365,7 +392,7 @@ status = "todo"
 [[paper]]
 id = "huber2013"
 family = 1
-order = 24
+order = 26
 authors = "Huber, Popescu"
 year = "2013"
 title = "Lassoing and corralling rooted phylogenetic trees"
@@ -377,7 +404,7 @@ status = "todo"
 [[paper]]
 id = "huber2014"
 family = 1
-order = 25
+order = 27
 authors = "Huber, Steel"
 year = "2014"
 title = "Reconstructing Fully-Resolved Trees from Triplet Cover Distances"
@@ -389,7 +416,7 @@ status = "todo"
 [[paper]]
 id = "warnow2017"
 family = 1
-order = 26
+order = 28
 authors = "Warnow"
 year = "2018"
 title = "Computational Phylogenetics: An Introduction to Designing Methods for Phylogeny Estimation"
@@ -401,7 +428,7 @@ status = "todo"
 [[paper]]
 id = "huber2017-minimum"
 family = 1
-order = 27
+order = 29
 authors = "Huber, Moulton, Steel"
 year = "2017"
 title = "Minimum triplet covers of binary phylogenetic X-trees"
@@ -413,7 +440,7 @@ status = "todo"
 [[paper]]
 id = "grunewald2018"
 family = 1
-order = 28
+order = 30
 authors = "Grünewald et al."
 year = "2018"
 title = "Combinatorial properties of triplet covers for binary trees"
@@ -425,7 +452,7 @@ status = "todo"
 [[paper]]
 id = "bordewich2020"
 family = 1
-order = 29
+order = 31
 authors = "Bordewich et al."
 year = "2020"
 title = "Algorithms and Complexity in Phylogenetics"
@@ -437,7 +464,7 @@ status = "todo"
 [[paper]]
 id = "parvini2020"
 family = 1
-order = 30
+order = 32
 authors = "Parvini, Braught, Fernández-Baca"
 year = "2020"
 title = "Checking Phylogenetic Decisiveness in Theory and in Practice"
@@ -449,7 +476,7 @@ status = "todo"
 [[paper]]
 id = "delucchi2020"
 family = 1
-order = 31
+order = 33
 authors = "Delucchi, Hoessly, Paolini"
 year = "2020"
 title = "Impossibility Results on Stability of Phylogenetic Consensus Methods"
@@ -461,7 +488,7 @@ status = "todo"
 [[paper]]
 id = "farah2020"
 family = 1
-order = 32
+order = 34
 authors = "Farah et al."
 year = "2020"
 title = "Phylogenomic terraces: presence and implication in species tree estimation from gene trees"
@@ -473,7 +500,7 @@ status = "todo"
 [[paper]]
 id = "parvini2021"
 family = 1
-order = 33
+order = 35
 authors = "Parvini, Fernández-Baca"
 year = "2021"
 title = "Exact Algorithms for No-Rainbow Coloring and Phylogenetic Decisiveness"
@@ -485,7 +512,7 @@ status = "todo"
 [[paper]]
 id = "farah2021"
 family = 1
-order = 34
+order = 36
 authors = "Farah et al."
 year = "2021"
 title = "Species Tree Estimation from Gene Trees by Minimizing Deep Coalescence and Maximizing Quartet Consistency: A Comparative Study and the Presence of Pseudo Species Tree Terraces"
@@ -497,7 +524,7 @@ status = "todo"
 [[paper]]
 id = "habib2024"
 family = 1
-order = 35
+order = 37
 authors = "Habib et al."
 year = "2024"
 title = "Terraces in species tree inference from gene trees"
@@ -509,7 +536,7 @@ status = "todo"
 [[paper]]
 id = "fischer2025-perfect"
 family = 1
-order = 36
+order = 38
 authors = "Fischer, Pott"
 year = "2025"
 title = "Perfect Taxon Sampling and Fixing Taxon Traceability: Introducing a Class of Phylogenetically Decisive Collections of Taxon Sets"
@@ -572,9 +599,21 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "agarwala1994"
+id = "warnow1993"
 family = 2
 order = 5
+authors = "Warnow"
+year = "1993"
+title = "Constructing phylogenetic trees efficiently using compatibility criteria"
+url = "https://doi.org/10.1080/0028825x.1993.10419501"
+kind = "theory+algorithm"
+root = "Warnow1993"
+status = "todo"
+
+[[paper]]
+id = "agarwala1994"
+family = 2
+order = 6
 authors = "Agarwala, Fernández-Baca"
 year = "1994"
 title = "A Polynomial-Time Algorithm for the Perfect Phylogeny Problem When the Number of Character States Is Fixed"
@@ -587,7 +626,7 @@ starred = true
 [[paper]]
 id = "kannan1994"
 family = 2
-order = 6
+order = 7
 authors = "Kannan, Warnow"
 year = "1994"
 title = "Inferring Evolutionary History from DNA Sequences"
@@ -599,7 +638,7 @@ status = "todo"
 [[paper]]
 id = "mcmorris1994"
 family = 2
-order = 7
+order = 8
 authors = "McMorris, Warnow, Wimer"
 year = "1994"
 title = "Triangulating Vertex-Colored Graphs"
@@ -611,7 +650,7 @@ status = "todo"
 [[paper]]
 id = "kannan1997"
 family = 2
-order = 8
+order = 9
 authors = "Kannan, Warnow"
 year = "1997"
 title = "A Fast Algorithm for the Computation and Enumeration of Perfect Phylogenies"
@@ -623,7 +662,7 @@ status = "todo"
 [[paper]]
 id = "bodlaender2000"
 family = 2
-order = 9
+order = 10
 authors = "Bodlaender et al."
 year = "2000"
 title = "The Hardness of Perfect Phylogeny, Feasible Register Assignment and Other Problems on Thin Colored Graphs"
@@ -635,7 +674,7 @@ status = "todo"
 [[paper]]
 id = "gusfield2002"
 family = 2
-order = 10
+order = 11
 authors = "Gusfield"
 year = "2002"
 title = "Haplotyping as Perfect Phylogeny: Conceptual Framework and Efficient Solutions"
@@ -647,7 +686,7 @@ status = "todo"
 [[paper]]
 id = "eskin2003"
 family = 2
-order = 11
+order = 12
 authors = "Eskin, Halperin, Karp"
 year = "2003"
 title = "Efficient Reconstruction of Haplotype Structure via Perfect Phylogeny"
@@ -659,7 +698,7 @@ status = "todo"
 [[paper]]
 id = "bafna2003"
 family = 2
-order = 12
+order = 13
 authors = "Bafna et al."
 year = "2003"
 title = "Haplotyping as Perfect Phylogeny: A Direct Approach"
@@ -671,7 +710,7 @@ status = "todo"
 [[paper]]
 id = "chung2003"
 family = 2
-order = 13
+order = 14
 authors = "Chung, Gusfield"
 year = "2003"
 title = "Perfect phylogeny haplotyper: haplotype inferral using a tree model"
@@ -683,7 +722,7 @@ status = "todo"
 [[paper]]
 id = "bafna2004"
 family = 2
-order = 14
+order = 15
 authors = "Bafna et al."
 year = "2004"
 title = "A Note on Efficient Computation of Haplotypes via Perfect Phylogeny"
@@ -695,7 +734,7 @@ status = "todo"
 [[paper]]
 id = "vijayasatya2005"
 family = 2
-order = 15
+order = 16
 authors = "VijayaSatya, Mukherjee"
 year = "2005"
 title = "An efficient algorithm for perfect phylogeny haplotyping"
@@ -707,7 +746,7 @@ status = "todo"
 [[paper]]
 id = "kimmel2005"
 family = 2
-order = 16
+order = 17
 authors = "Kimmel, Shamir"
 year = "2005"
 title = "THE INCOMPLETE PERFECT PHYLOGENY HAPLOTYPE PROBLEM"
@@ -719,7 +758,7 @@ status = "todo"
 [[paper]]
 id = "ding2006"
 family = 2
-order = 17
+order = 18
 authors = "Ding, Filkov, Gusfield"
 year = "2006"
 title = "A Linear-Time Algorithm for the Perfect Phylogeny Haplotyping (PPH) Problem"
@@ -731,7 +770,7 @@ status = "todo"
 [[paper]]
 id = "vijayasatya2006"
 family = 2
-order = 18
+order = 19
 authors = "VijayaSatya, Mukherjee"
 year = "2006"
 title = "An Optimal Algorithm for Perfect Phylogeny Haplotyping"
@@ -743,7 +782,7 @@ status = "todo"
 [[paper]]
 id = "blelloch2006"
 family = 2
-order = 19
+order = 20
 authors = "Blelloch et al."
 year = "2006"
 title = "Fixed Parameter Tractability of Binary Near-Perfect Phylogenetic Tree Reconstruction"
@@ -755,7 +794,7 @@ status = "todo"
 [[paper]]
 id = "gusfield2007"
 family = 2
-order = 20
+order = 21
 authors = "Gusfield, Bansal, Bafna, Song"
 year = "2007"
 title = "A Decomposition Theory for Phylogenetic Networks and Incompatible Characters"
@@ -769,7 +808,7 @@ note = "The source of blobs: the papers on the tree of blobs cite it (lean4-phyl
 [[paper]]
 id = "vaniersel2008"
 family = 2
-order = 21
+order = 22
 authors = "van Iersel et al."
 year = "2008"
 title = "Shorelines of Islands of Tractability: Algorithms for Parsimony and Minimum Perfect Phylogeny Haplotyping Problems"
@@ -781,7 +820,7 @@ status = "todo"
 [[paper]]
 id = "satya2008"
 family = 2
-order = 22
+order = 23
 authors = "Vijaya Satya, Mukherjee"
 year = "2008"
 title = "The Undirected Incomplete Perfect Phylogeny Problem"
@@ -793,7 +832,7 @@ status = "todo"
 [[paper]]
 id = "gramm2009"
 family = 2
-order = 23
+order = 24
 authors = "Gramm et al."
 year = "2009"
 title = "On the complexity of SNP block partitioning under the perfect phylogeny model"
@@ -805,7 +844,7 @@ status = "todo"
 [[paper]]
 id = "gusfield2010"
 family = 2
-order = 24
+order = 25
 authors = "Gusfield"
 year = "2010"
 title = "The Multi-State Perfect Phylogeny Problem with Missing and Removable Data: Solutions via Integer-Programming and Chordal Graph Theory"
@@ -817,7 +856,7 @@ status = "todo"
 [[paper]]
 id = "awasthi2012"
 family = 2
-order = 25
+order = 26
 authors = "Awasthi et al."
 year = "2012"
 title = "Additive Approximation for Near-Perfect Phylogeny Construction"
@@ -829,7 +868,7 @@ status = "todo"
 [[paper]]
 id = "habib2013"
 family = 2
-order = 26
+order = 27
 authors = "Habib, Stacho"
 year = "2013"
 title = "Unique perfect phylogeny is intractable"
@@ -841,7 +880,7 @@ status = "todo"
 [[paper]]
 id = "bonizzoni2014"
 family = 2
-order = 27
+order = 28
 authors = "Bonizzoni et al."
 year = "2014"
 title = "Explaining evolution via constrained persistent perfect phylogeny"
@@ -853,7 +892,7 @@ status = "todo"
 [[paper]]
 id = "elkebir2016"
 family = 2
-order = 28
+order = 29
 authors = "El-Kebir et al."
 year = "2016"
 title = "Multi-State Perfect Phylogeny Mixture Deconvolution and Applications to Cancer Sequencing"
@@ -865,7 +904,7 @@ status = "todo"
 [[paper]]
 id = "kelk2017"
 family = 2
-order = 29
+order = 30
 authors = "Kelk, Stamoulis"
 year = "2017"
 title = "A Note on Convex Characters, Fibonacci Numbers and Exponential-Time Algorithms"
@@ -877,7 +916,7 @@ status = "todo"
 [[paper]]
 id = "hujdurovic2018"
 family = 2
-order = 30
+order = 31
 authors = "Hujdurović et al."
 year = "2018"
 title = "Complexity and Algorithms for Finding a Perfect Phylogeny from Mixed Tumor Samples"
@@ -889,7 +928,7 @@ status = "todo"
 [[paper]]
 id = "pradhan2018"
 family = 2
-order = 31
+order = 32
 authors = "Pradhan, El-Kebir"
 year = "2018"
 title = "On the Non-uniqueness of Solutions to the Perfect Phylogeny Mixture Problem"
@@ -901,7 +940,7 @@ status = "todo"
 [[paper]]
 id = "vaniersel2019-third"
 family = 2
-order = 32
+order = 33
 authors = "van Iersel, Jones, Kelk"
 year = "2019"
 title = "A Third Strike Against Perfect Phylogeny"
@@ -913,7 +952,7 @@ status = "todo"
 [[paper]]
 id = "ray2019"
 family = 2
-order = 33
+order = 34
 authors = "Ray et al."
 year = "2019"
 title = "Exact inference under the perfect phylogeny model"
@@ -925,7 +964,7 @@ status = "todo"
 [[paper]]
 id = "fernandezbaca2019"
 family = 2
-order = 34
+order = 35
 authors = "Fernández-Baca, Liu"
 year = "2019"
 title = "Tree Compatibility, Incomplete Directed Perfect Phylogeny, and Dynamic Graph Connectivity: An Experimental Study"
@@ -937,7 +976,7 @@ status = "todo"
 [[paper]]
 id = "wu2020"
 family = 2
-order = 35
+order = 36
 authors = "Wu"
 year = "2020"
 title = "Accurate and efficient cell lineage tree inference from noisy single cell data: the maximum likelihood perfect phylogeny approach"
@@ -949,7 +988,7 @@ status = "todo"
 [[paper]]
 id = "bernardini2020"
 family = 2
-order = 36
+order = 37
 authors = "Bernardini, Bonizzoni, Gawrychowski"
 year = "2021"
 title = "Incomplete Directed Perfect Phylogeny in Linear Time"
@@ -961,7 +1000,7 @@ status = "todo"
 [[paper]]
 id = "palacios2021"
 family = 2
-order = 37
+order = 38
 authors = "Palacios et al."
 year = "2022"
 title = "Enumeration of binary trees compatible with a perfect phylogeny"
@@ -973,7 +1012,7 @@ status = "todo"
 [[paper]]
 id = "devlas2023"
 family = 2
-order = 38
+order = 39
 authors = "de Vlas"
 year = "2024"
 title = "On the Parameterized Complexity of the Perfect Phylogeny Problem"
@@ -985,7 +1024,7 @@ status = "todo"
 [[paper]]
 id = "sheu2023"
 family = 2
-order = 39
+order = 40
 authors = "Sheu, Wang"
 year = "2023"
 title = "Parameterized Complexity for Finding a Perfect Phylogeny from Mixed Tumor Samples"
@@ -997,7 +1036,7 @@ status = "todo"
 [[paper]]
 id = "sheu2025"
 family = 2
-order = 40
+order = 41
 authors = "Sheu, Wang"
 year = "2025"
 title = "A Kernelization Algorithm for Finding a Perfect Phylogeny From Mixed Tumor Samples"
@@ -1009,7 +1048,7 @@ status = "todo"
 [[paper]]
 id = "marangola2025"
 family = 2
-order = 41
+order = 42
 authors = "Marangola, Sheikholeslami, Bento"
 year = "2025"
 title = "Constraints on the perfect phylogeny mixture model and their effect on reducing degeneracy"
@@ -1023,9 +1062,21 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "bendor1998"
+id = "erdos1997"
 family = 3
 order = 1
+authors = "Erdős et al."
+year = "1997"
+title = "Local quartet splits of a binary tree infer all quartet splits via one dyadic inference rule"
+url = "http://www.cai.sk/ojs/index.php/cai/article/view/669"
+kind = "theory"
+root = "Erdos1997"
+status = "todo"
+
+[[paper]]
+id = "bendor1998"
+family = 3
+order = 2
 authors = "Ben-Dor et al."
 year = "1998"
 title = "Constructing Phylogenies from Quartets: Elucidation of Eutherian Superordinal Relationships"
@@ -1037,7 +1088,7 @@ status = "todo"
 [[paper]]
 id = "ng2000"
 family = 3
-order = 2
+order = 3
 authors = "Ng, Steel, Wormald"
 year = "2000"
 title = "The difficulty of constructing a leaf-labelled tree including or avoiding given subtrees"
@@ -1049,7 +1100,7 @@ status = "todo"
 [[paper]]
 id = "jiang2001"
 family = 3
-order = 3
+order = 4
 authors = "Jiang, Kearney, Li"
 year = "2001"
 title = "A polynomial time approximation scheme for inferring evolutionary trees from quartet topologies and its application"
@@ -1061,7 +1112,7 @@ status = "todo"
 [[paper]]
 id = "bryant2001"
 family = 3
-order = 4
+order = 5
 authors = "Bryant, Steel"
 year = "2001"
 title = "Constructing Optimal Trees from Quartets"
@@ -1073,7 +1124,7 @@ status = "todo"
 [[paper]]
 id = "gramm2001"
 family = 3
-order = 5
+order = 6
 authors = "Gramm, Niedermeier"
 year = "2001"
 title = "Minimum Quartet Inconsistency Is Fixed Parameter Tractable"
@@ -1085,7 +1136,7 @@ status = "todo"
 [[paper]]
 id = "chor2001"
 family = 3
-order = 6
+order = 7
 authors = "Chor"
 year = "2001"
 title = "Open Problems"
@@ -1097,7 +1148,7 @@ status = "todo"
 [[paper]]
 id = "gramm2003-fixedparameter"
 family = 3
-order = 7
+order = 8
 authors = "Gramm, Niedermeier"
 year = "2003"
 title = "A fixed-parameter algorithm for minimum quartet inconsistency"
@@ -1109,7 +1160,7 @@ status = "todo"
 [[paper]]
 id = "gramm2003-consensus"
 family = 3
-order = 8
+order = 9
 authors = "Gramm"
 year = "2003"
 title = "Fixed-Parameter Algorithms for the Consensus Analysis of Genomic Data"
@@ -1121,7 +1172,7 @@ status = "todo"
 [[paper]]
 id = "wu2005"
 family = 3
-order = 9
+order = 10
 authors = "Wu, You, Lin"
 year = "2005"
 title = "A Lookahead Branch-and-Bound Algorithm for the Maximum Quartet Consistency Problem"
@@ -1133,7 +1184,7 @@ status = "todo"
 [[paper]]
 id = "wu2006"
 family = 3
-order = 10
+order = 11
 authors = "Wu, You, Lin"
 year = "2006"
 title = "A polynomial time algorithm for the minimum quartet inconsistency problem with O(n) quartet errors"
@@ -1145,7 +1196,7 @@ status = "todo"
 [[paper]]
 id = "grunewald2008"
 family = 3
-order = 11
+order = 12
 authors = "Grünewald, Humphries, Semple"
 year = "2008"
 title = "Quartet Compatibility and the Quartet Graph"
@@ -1157,7 +1208,7 @@ status = "todo"
 [[paper]]
 id = "snir2008"
 family = 3
-order = 12
+order = 13
 authors = "Snir, Warnow, Rao"
 year = "2008"
 title = "Short Quartet Puzzling: A New Quartet-Based Phylogeny Reconstruction Algorithm"
@@ -1169,7 +1220,7 @@ status = "todo"
 [[paper]]
 id = "morgado2010"
 family = 3
-order = 13
+order = 14
 authors = "Morgado, Marques-Silva"
 year = "2010"
 title = "Combinatorial Optimization Solutions for the Maximum Quartet Consistency Problem"
@@ -1181,7 +1232,7 @@ status = "todo"
 [[paper]]
 id = "chang2010"
 family = 3
-order = 14
+order = 15
 authors = "Chang, Lin, Rossmanith"
 year = "2010"
 title = "New Fixed-Parameter Algorithms for the Minimum Quartet Inconsistency Problem"
@@ -1193,7 +1244,7 @@ status = "todo"
 [[paper]]
 id = "dowden2010"
 family = 3
-order = 15
+order = 16
 authors = "Dowden"
 year = "2010"
 title = "On the maximum size of minimal definitive quartet sets"
@@ -1205,7 +1256,7 @@ status = "todo"
 [[paper]]
 id = "cho2010"
 family = 3
-order = 16
+order = 17
 authors = "Cho, Joe, Kim"
 year = "2010"
 title = "QUARTET CONSISTENCY COUNT METHOD FOR RECONSTRUCTING PHYLOGENETIC TREES"
@@ -1217,7 +1268,7 @@ status = "todo"
 [[paper]]
 id = "qmc"
 family = 3
-order = 17
+order = 18
 short = "QMC"
 authors = "Snir, Rao"
 year = "2010"
@@ -1230,7 +1281,7 @@ status = "todo"
 [[paper]]
 id = "snir2011"
 family = 3
-order = 18
+order = 19
 authors = "Snir, Yuster"
 year = "2011"
 title = "A Linear Time Approximation Scheme for Maximum Quartet Consistency on Sparse Sampled Inputs"
@@ -1242,7 +1293,7 @@ status = "todo"
 [[paper]]
 id = "qmc-fast"
 family = 3
-order = 19
+order = 20
 authors = "Snir, Rao"
 year = "2012"
 title = "Quartet MaxCut: A Fast Algorithm for Amalgamating Quartet Trees"
@@ -1255,7 +1306,7 @@ builds_on = ["qmc"]
 [[paper]]
 id = "snir2012"
 family = 3
-order = 20
+order = 21
 authors = "Snir, Yuster"
 year = "2012"
 title = "Reconstructing Approximate Phylogenetic Trees from Quartet Samples"
@@ -1267,7 +1318,7 @@ status = "todo"
 [[paper]]
 id = "bonet2012"
 family = 3
-order = 21
+order = 22
 authors = "Bonet, Linz, St. John"
 year = "2012"
 title = "The Complexity of Finding Multiple Solutions to Betweenness and Quartet Compatibility"
@@ -1279,7 +1330,7 @@ status = "todo"
 [[paper]]
 id = "brown2013"
 family = 3
-order = 22
+order = 23
 authors = "Brown, Truszkowski"
 year = "2013"
 title = "Fast error-tolerant quartet phylogeny algorithms"
@@ -1291,7 +1342,7 @@ status = "todo"
 [[paper]]
 id = "qfm"
 family = 3
-order = 23
+order = 24
 short = "QFM"
 authors = "Reaz, Bayzid, Rahman"
 year = "2014"
@@ -1304,7 +1355,7 @@ status = "todo"
 [[paper]]
 id = "alon2014"
 family = 3
-order = 24
+order = 25
 authors = "Alon, Snir, Yuster"
 year = "2014"
 title = "On the compatibility of quartet trees"
@@ -1316,7 +1367,7 @@ status = "todo"
 [[paper]]
 id = "wqmc"
 family = 3
-order = 25
+order = 26
 short = "wQMC"
 authors = "Avni, Cohen, Snir"
 year = "2015"
@@ -1330,7 +1381,7 @@ builds_on = ["qmc"]
 [[paper]]
 id = "moan2016"
 family = 3
-order = 26
+order = 27
 authors = "Moan, Rusinko"
 year = "2016"
 title = "Combinatorics of linked systems of quartet trees"
@@ -1342,7 +1393,7 @@ status = "todo"
 [[paper]]
 id = "lafond2019"
 family = 3
-order = 27
+order = 28
 authors = "Lafond, Scornavacca"
 year = "2019"
 title = "On the Weighted Quartet Consensus Problem"
@@ -1354,7 +1405,7 @@ status = "todo"
 [[paper]]
 id = "chatziafratis2022"
 family = 3
-order = 28
+order = 29
 authors = "Chatziafratis, Makarychev"
 year = "2022"
 title = "Triplet Reconstruction and all other Phylogenetic CSPs are Approximation Resistant"
@@ -1366,7 +1417,7 @@ status = "todo"
 [[paper]]
 id = "arasti2024"
 family = 3
-order = 29
+order = 30
 authors = "Arasti, Mirarab"
 year = "2024"
 title = "Median quartet tree search algorithms using optimal subtree prune and regraft"
@@ -1378,7 +1429,7 @@ status = "todo"
 [[paper]]
 id = "lin2026-logarithmfree"
 family = 3
-order = 30
+order = 31
 authors = "Lin"
 year = "2026"
 title = "A logarithm-free subexponential algorithm for minimum quartet inconsistency"
@@ -1390,7 +1441,7 @@ status = "todo"
 [[paper]]
 id = "arvanitakis2026-strong"
 family = 3
-order = 31
+order = 32
 authors = "Arvanitakis et al."
 year = "2026"
 title = "Strong Refutation of Ordering, Phylogenetic, and Ordinary CSPs, and New Satisfiability and Refutation Thresholds for Triplet and Quartet Reconstruction"
@@ -1402,7 +1453,7 @@ status = "todo"
 [[paper]]
 id = "lin2026-strong"
 family = 3
-order = 32
+order = 33
 authors = "Lin"
 year = "2026"
 title = "Strong Testability of Full Quartet Consistency with Polynomial Query Bounds"
