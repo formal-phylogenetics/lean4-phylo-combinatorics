@@ -30,14 +30,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 38 | 0 | 0 | 2 | 36 |
-| [2. Perfect phylogeny and character compatibility](#2-perfect-phylogeny-and-character-compatibility) | 42 | 1 | 0 | 0 | 41 |
+| [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 41 | 0 | 0 | 2 | 39 |
+| [2. Perfect phylogeny and character compatibility](#2-perfect-phylogeny-and-character-compatibility) | 46 | 1 | 0 | 0 | 45 |
 | [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 33 | 0 | 0 | 0 | 33 |
 | [4. Tree shape and balance](#4-tree-shape-and-balance) | 15 | 0 | 0 | 0 | 15 |
 | [5. Induced subtrees and decks](#5-induced-subtrees-and-decks) | 9 | 0 | 0 | 0 | 9 |
 | [6. Network structure and enumeration](#6-network-structure-and-enumeration) | 77 | 0 | 0 | 0 | 77 |
 | [7. Phylogenetic diversity](#7-phylogenetic-diversity) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **219** | **1** | **0** | **2** | **216** |
+| **All** | **226** | **1** | **0** | **2** | **223** |
 
 <!-- END catalog:summary -->
 
@@ -62,8 +62,11 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Steel (1992), [The Complexity of Reconstructing Trees from Qualitative Characters and Subtrees](https://doi.org/10.1007/BF02618470), partly covered by lean4-phylogenetics
 - [ ] Warnow (1994), [Tree Compatibility and Inferring Evolutionary History](https://doi.org/10.1006/jagm.1994.1018)
 - [ ] Leclerc (1995), [Minimum spanning trees for tree metrics: abridgements and adjustments](https://doi.org/10.1007/bf03040856)
+- [ ] Kannan, Warnow (1995), [Tree Reconstruction from Partial Orders](https://doi.org/10.1137/s0097539793252195)
 - [ ] Ng, Wormald (1996), [Reconstruction of rooted trees from subtrees](https://doi.org/10.1016/0166-218x(95)00074-2)
 - [ ] Phillips, Warnow (1996), [The asymmetric median tree — A new model for building consensus trees](https://doi.org/10.1016/s0166-218x(96)00071-6)
+- [ ] Kannan, Lawler, Warnow (1996), [Determining the Evolutionary Tree Using Experiments](https://doi.org/10.1006/jagm.1996.0035)
+- [ ] Kannan, Warnow, Yooseph (1998), [Computing the Local Consensus of Trees](https://doi.org/10.1137/s0097539795287642)
 - [ ] Henzinger, King, Warnow (1999), [Constructing a Tree from Homeomorphic Subtrees, with Applications to Computational Evolutionary Biology](https://doi.org/10.1007/PL00009268)
 - [ ] Warnow (1999), [Some combinatorial optimization problems in phylogenetics](https://experts.illinois.edu/en/publications/some-combinatorial-optimization-problems-in-phylogenetics)
 - [ ] Yang (2000), [Complexity of the simplest phylogenetic estimation problem](https://doi.org/10.1098/rspb.2000.0974)
@@ -104,7 +107,11 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Agarwala, Fernández-Baca (1994), [A Polynomial-Time Algorithm for the Perfect Phylogeny Problem When the Number of Character States Is Fixed](https://doi.org/10.1137/S0097539793244587)
 - [ ] Kannan, Warnow (1994), [Inferring Evolutionary History from DNA Sequences](https://doi.org/10.1137/S0097539791222171)
 - [ ] McMorris, Warnow, Wimer (1994), [Triangulating Vertex-Colored Graphs](https://doi.org/10.1137/S0895480192229273)
+- [ ] Benham et al. (1995), [Hen's Teeth and Whale's Feet: Generalized Characters and Their Compatibility](https://doi.org/10.1089/cmb.1995.2.515)
+- [ ] Goldberg et al. (1996), [Minimizing phylogenetic number to find good evolutionary trees](https://doi.org/10.1016/s0166-218x(96)00060-1)
 - [ ] Kannan, Warnow (1997), [A Fast Algorithm for the Computation and Enumeration of Perfect Phylogenies](https://doi.org/10.1137/S0097539794279067)
+- [ ] Bonet et al. (1998), [Better Methods for Solving Parsimony and Compatibility](https://doi.org/10.1089/cmb.1998.5.391)
+- [ ] Bonet et al. (1999), [Constructing Evolutionary Trees in the Presence of Polymorphic Characters](https://doi.org/10.1137/s0097539796324636)
 - [ ] Bodlaender et al. (2000), [The Hardness of Perfect Phylogeny, Feasible Register Assignment and Other Problems on Thin Colored Graphs](https://doi.org/10.1016/S0304-3975(98)00342-9)
 - [ ] Gusfield (2002), [Haplotyping as Perfect Phylogeny: Conceptual Framework and Efficient Solutions](https://doi.org/10.1145/565196.565218)
 - [ ] Eskin, Halperin, Karp (2003), [Efficient Reconstruction of Haplotype Structure via Perfect Phylogeny](https://doi.org/10.1142/s0219720003000174)
