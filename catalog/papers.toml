@@ -1485,6 +1485,9 @@ url = "https://doi.org/10.1016/j.tcs.2018.10.005"
 kind = "theory"
 root = "Lafond2019"
 status = "todo"
+covered_by = [
+  { repo = "lean4-astral", what = "Theorem 1, the NP-hardness of Weighted Quartet Consensus, for its decision version: the reduction from Cyclic Ordering with rooted caterpillars as the outer trees and a converse without Lemma 3, Lemma 1, and the construction in polynomial time (Astral/External/LafondScornavacca2019)" },
+]
 
 [[paper]]
 id = "chatziafratis2022"
