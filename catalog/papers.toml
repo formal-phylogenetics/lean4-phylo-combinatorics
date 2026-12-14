@@ -1361,7 +1361,7 @@ url = "https://doi.org/10.1109/TCBB.2008.133"
 kind = "method"
 root = "Qmc"
 status = "formalized"
-commit = "9e7f1cfcf2920a87936d7d46d3e8ec4c95261b99"
+commit = "35891f6f0b71c6b6749ead7a5d3b3d66d0a6bc3e"
 covered_by = [
   { repo = "lean4-tree-qmc", what = "the quartet graph of good and bad edges and the objective of the cut, and the divide-and-conquer framework with artificial taxa, the four cases of a quartet after a split and the discarded quartets, as TREE-QMC's supplement restates them (TreeQmc/QuartetGraph.lean, TreeQmc/Framework.lean)" },
 ]
