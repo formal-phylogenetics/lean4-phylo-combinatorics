@@ -32,12 +32,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 41 | 0 | 0 | 3 | 38 |
 | [2. Perfect phylogeny and character compatibility](#2-perfect-phylogeny-and-character-compatibility) | 46 | 1 | 0 | 0 | 45 |
-| [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 33 | 1 | 0 | 1 | 31 |
+| [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 33 | 1 | 0 | 2 | 30 |
 | [4. Tree shape and balance](#4-tree-shape-and-balance) | 15 | 0 | 0 | 0 | 15 |
 | [5. Induced subtrees and decks](#5-induced-subtrees-and-decks) | 9 | 0 | 0 | 0 | 9 |
 | [6. Network structure and enumeration](#6-network-structure-and-enumeration) | 77 | 0 | 0 | 0 | 77 |
 | [7. Phylogenetic diversity](#7-phylogenetic-diversity) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **226** | **2** | **0** | **4** | **220** |
+| **All** | **226** | **2** | **0** | **5** | **219** |
 
 <!-- END catalog:summary -->
 
@@ -175,7 +175,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Alon, Snir, Yuster (2014), [On the compatibility of quartet trees](https://doi.org/10.1137/130941043)
 - [ ] Avni, Cohen, Snir (2015), [Weighted Quartets Phylogenetics](https://doi.org/10.1093/sysbio/syu087), partly covered by lean4-tree-qmc
 - [ ] Moan, Rusinko (2016), [Combinatorics of linked systems of quartet trees](https://doi.org/10.2140/involve.2016.9.171)
-- [ ] Lafond, Scornavacca (2019), [On the Weighted Quartet Consensus Problem](https://doi.org/10.1016/j.tcs.2018.10.005)
+- [ ] Lafond, Scornavacca (2019), [On the Weighted Quartet Consensus Problem](https://doi.org/10.1016/j.tcs.2018.10.005), partly covered by lean4-astral, lean4-astral-pro
 - [ ] Chatziafratis, Makarychev (2022), [Triplet Reconstruction and all other Phylogenetic CSPs are Approximation Resistant](https://arxiv.org/abs/2212.12765)
 - [ ] Arasti, Mirarab (2024), [Median quartet tree search algorithms using optimal subtree prune and regraft](https://doi.org/10.1186/s13015-024-00257-3)
 - [ ] Lin (2026), [A logarithm-free subexponential algorithm for minimum quartet inconsistency](https://arxiv.org/abs/2611.01569)
