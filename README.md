@@ -32,12 +32,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 41 | 0 | 0 | 2 | 39 |
 | [2. Perfect phylogeny and character compatibility](#2-perfect-phylogeny-and-character-compatibility) | 46 | 1 | 0 | 0 | 45 |
-| [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 33 | 0 | 0 | 2 | 31 |
+| [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 33 | 0 | 1 | 1 | 31 |
 | [4. Tree shape and balance](#4-tree-shape-and-balance) | 15 | 0 | 0 | 0 | 15 |
 | [5. Induced subtrees and decks](#5-induced-subtrees-and-decks) | 9 | 0 | 0 | 0 | 9 |
 | [6. Network structure and enumeration](#6-network-structure-and-enumeration) | 77 | 0 | 0 | 0 | 77 |
 | [7. Phylogenetic diversity](#7-phylogenetic-diversity) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **226** | **1** | **0** | **4** | **221** |
+| **All** | **226** | **1** | **1** | **3** | **221** |
 
 <!-- END catalog:summary -->
 
@@ -165,7 +165,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Chang, Lin, Rossmanith (2010), [New Fixed-Parameter Algorithms for the Minimum Quartet Inconsistency Problem](https://doi.org/10.1007/s00224-009-9165-y)
 - [ ] Dowden (2010), [On the maximum size of minimal definitive quartet sets](https://doi.org/10.1016/j.disc.2010.06.002)
 - [ ] Cho, Joe, Kim (2010), [QUARTET CONSISTENCY COUNT METHOD FOR RECONSTRUCTING PHYLOGENETIC TREES](https://doi.org/10.4134/ckms.2010.25.1.149)
-- [ ] Snir, Rao (2010), [Quartets MaxCut: A Divide and Conquer Quartets Algorithm](https://doi.org/10.1109/TCBB.2008.133), partly covered by lean4-tree-qmc
+- [ ] Snir, Rao (2010), [Quartets MaxCut: A Divide and Conquer Quartets Algorithm](https://doi.org/10.1109/TCBB.2008.133), in progress
 - [ ] Snir, Yuster (2011), [A Linear Time Approximation Scheme for Maximum Quartet Consistency on Sparse Sampled Inputs](https://doi.org/10.1137/110820555)
 - [ ] Snir, Rao (2012), [Quartet MaxCut: A Fast Algorithm for Amalgamating Quartet Trees](https://doi.org/10.1016/j.ympev.2011.06.021)
 - [ ] Snir, Yuster (2012), [Reconstructing Approximate Phylogenetic Trees from Quartet Samples](https://doi.org/10.1137/11086964X)
