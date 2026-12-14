@@ -889,7 +889,7 @@ url = "https://doi.org/10.1089/cmb.2006.0137"
 kind = "theory+algorithm"
 root = "Gusfield2007"
 status = "formalized"
-commit = "bd3940001c6f030816f13191b348596763b1f146"
+commit = "bf815754e1d7c9e8aac2b469f51c9a9836d55c9e"
 note = "The source of blobs: the papers on the tree of blobs cite it (lean4-phylo-tree-of-blobs, docs/OVERVIEW.md)."
 
 [[paper]]
@@ -1364,7 +1364,7 @@ url = "https://doi.org/10.1109/TCBB.2008.133"
 kind = "method"
 root = "Qmc"
 status = "formalized"
-commit = "35891f6f0b71c6b6749ead7a5d3b3d66d0a6bc3e"
+commit = "df15338b51b6759b369eaa6d43630f35145c9384"
 covered_by = [
   { repo = "lean4-tree-qmc", what = "the quartet graph of good and bad edges and the objective of the cut, and the divide-and-conquer framework with artificial taxa, the four cases of a quartet after a split and the discarded quartets, as TREE-QMC's supplement restates them (TreeQmc/QuartetGraph.lean, TreeQmc/Framework.lean)" },
 ]
