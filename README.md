@@ -30,14 +30,14 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 41 | 0 | 0 | 2 | 39 |
+| [1. Tree characterization, compatibility and reconstruction](#1-tree-characterization-compatibility-and-reconstruction) | 41 | 0 | 0 | 3 | 38 |
 | [2. Perfect phylogeny and character compatibility](#2-perfect-phylogeny-and-character-compatibility) | 46 | 1 | 0 | 0 | 45 |
 | [3. Quartet amalgamation and optimization](#3-quartet-amalgamation-and-optimization) | 33 | 1 | 0 | 1 | 31 |
 | [4. Tree shape and balance](#4-tree-shape-and-balance) | 15 | 0 | 0 | 0 | 15 |
 | [5. Induced subtrees and decks](#5-induced-subtrees-and-decks) | 9 | 0 | 0 | 0 | 9 |
 | [6. Network structure and enumeration](#6-network-structure-and-enumeration) | 77 | 0 | 0 | 0 | 77 |
 | [7. Phylogenetic diversity](#7-phylogenetic-diversity) | 5 | 0 | 0 | 0 | 5 |
-| **All** | **226** | **2** | **0** | **3** | **221** |
+| **All** | **226** | **2** | **0** | **4** | **220** |
 
 <!-- END catalog:summary -->
 
@@ -58,7 +58,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Buneman (1971), [The Recovery of Trees from Measures of Dissimilarity](https://homepages.inf.ed.ac.uk/opb/homepagefiles/phylogeny-scans/manuscripts.pdf), partly covered by lean4-phylogenetics
 - [ ] ★ Sattath, Tversky (1977), [Additive Similarity Trees](https://doi.org/10.1007/BF02293654)
 - [ ] ★ Aho et al. (1981), [Inferring a Tree from Lowest Common Ancestors with an Application to the Optimization of Relational Expressions](https://doi.org/10.1137/0210030)
-- [ ] ★ Bandelt, Dress (1992), [A canonical decomposition theory for metrics on a finite set](https://doi.org/10.1016/0001-8708(92)90061-O)
+- [ ] ★ Bandelt, Dress (1992), [A canonical decomposition theory for metrics on a finite set](https://doi.org/10.1016/0001-8708(92)90061-O), partly covered by lean4-nanuq
 - [ ] ★ Steel (1992), [The Complexity of Reconstructing Trees from Qualitative Characters and Subtrees](https://doi.org/10.1007/BF02618470), partly covered by lean4-phylogenetics
 - [ ] Warnow (1994), [Tree Compatibility and Inferring Evolutionary History](https://doi.org/10.1006/jagm.1994.1018)
 - [ ] Leclerc (1995), [Minimum spanning trees for tree metrics: abridgements and adjustments](https://doi.org/10.1007/bf03040856)

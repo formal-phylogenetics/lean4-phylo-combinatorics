@@ -127,8 +127,11 @@ title = "A canonical decomposition theory for metrics on a finite set"
 url = "https://doi.org/10.1016/0001-8708(92)90061-O"
 kind = "theory"
 root = "Bandelt1992"
-status = "todo"
+status = "partial"
 starred = true
+covered_by = [
+  { repo = "lean4-nanuq", what = "Theorem 3 on circular collections of splits: the isolation indices of the distance of a circular weighted split system are its weights, so the distance determines the weights among circular systems; circular collections are weakly compatible (Nanuq/External/BandeltDress1992)" },
+]
 
 [[paper]]
 id = "steel1992"
