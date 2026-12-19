@@ -889,7 +889,7 @@ url = "https://doi.org/10.1089/cmb.2006.0137"
 kind = "theory+algorithm"
 root = "Gusfield2007"
 status = "formalized"
-commit = "fb877fa5cce6d34b267ce20031d4df71f4b02432"
+commit = "8c88c9a383129c92b34242a225f83f6d89da4088"
 note = "The source of blobs: the papers on the tree of blobs cite it (lean4-phylo-tree-of-blobs, docs/OVERVIEW.md)."
 
 [[paper]]
