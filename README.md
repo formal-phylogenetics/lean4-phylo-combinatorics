@@ -173,7 +173,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Brown, Truszkowski (2013), [Fast error-tolerant quartet phylogeny algorithms](https://doi.org/10.1016/j.tcs.2012.02.016)
 - [ ] Reaz, Bayzid, Rahman (2014), [Accurate Phylogenetic Tree Reconstruction from Quartets: A Heuristic Approach](https://doi.org/10.1371/journal.pone.0104008)
 - [ ] Alon, Snir, Yuster (2014), [On the compatibility of quartet trees](https://doi.org/10.1137/130941043)
-- [ ] Avni, Cohen, Snir (2015), [Weighted Quartets Phylogenetics](https://doi.org/10.1093/sysbio/syu087), partly covered by lean4-tree-qmc
+- [ ] Avni, Cohen, Snir (2015), [Weighted Quartets Phylogenetics](https://doi.org/10.1093/sysbio/syu087), partly covered by lean4-phylo-qmc
 - [ ] Moan, Rusinko (2016), [Combinatorics of linked systems of quartet trees](https://doi.org/10.2140/involve.2016.9.171)
 - [ ] Lafond, Scornavacca (2019), [On the Weighted Quartet Consensus Problem](https://doi.org/10.1016/j.tcs.2018.10.005), partly covered by lean4-astral, lean4-astral-pro
 - [ ] Chatziafratis, Makarychev (2022), [Triplet Reconstruction and all other Phylogenetic CSPs are Approximation Resistant](https://arxiv.org/abs/2212.12765)
